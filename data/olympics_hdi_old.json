@@ -1,0 +1,5816 @@
+[
+    {
+        "year": 1992,
+        "code": "ALG",
+        "medal_count": 2,
+        "country": "Algeria",
+        "hdi": 0.601,
+        "ratio": 3.3277870216,
+        "ratio_norm": 0.0054296994
+    },
+    {
+        "year": 1992,
+        "code": "ARG",
+        "medal_count": 2,
+        "country": "Argentina",
+        "hdi": 0.743,
+        "ratio": 2.6917900404,
+        "ratio_norm": 0.0037278135
+    },
+    {
+        "year": 1992,
+        "code": "AUS",
+        "medal_count": 61,
+        "country": "Australia",
+        "hdi": 0.868,
+        "ratio": 70.2764976959,
+        "ratio_norm": 0.1845800286
+    },
+    {
+        "year": 1992,
+        "code": "AUT",
+        "medal_count": 47,
+        "country": "Austria",
+        "hdi": 0.841,
+        "ratio": 55.8858501784,
+        "ratio_norm": 0.146071606
+    },
+    {
+        "year": 1992,
+        "code": "BAH",
+        "medal_count": 1,
+        "country": "Bahamas",
+        "hdi": 0.762,
+        "ratio": 1.312335958,
+        "ratio_norm": 0.0000364854
+    },
+    {
+        "year": 1992,
+        "code": "BEL",
+        "medal_count": 3,
+        "country": "Belgium",
+        "hdi": 0.845,
+        "ratio": 3.550295858,
+        "ratio_norm": 0.0060251184
+    },
+    {
+        "year": 1992,
+        "code": "BLR",
+        "medal_count": 2,
+        "country": null,
+        "hdi": null,
+        "ratio": null,
+        "ratio_norm": null
+    },
+    {
+        "year": 1992,
+        "code": "BRA",
+        "medal_count": 14,
+        "country": "Brazil",
+        "hdi": 0.648,
+        "ratio": 21.6049382716,
+        "ratio_norm": 0.0543381493
+    },
+    {
+        "year": 1992,
+        "code": "BUL",
+        "medal_count": 17,
+        "country": "Bulgaria",
+        "hdi": 0.709,
+        "ratio": 23.9774330042,
+        "ratio_norm": 0.0606867886
+    },
+    {
+        "year": 1992,
+        "code": "CAN",
+        "medal_count": 117,
+        "country": "Canada",
+        "hdi": 0.873,
+        "ratio": 134.0206185567,
+        "ratio_norm": 0.355155087
+    },
+    {
+        "year": 1992,
+        "code": "CHN",
+        "medal_count": 88,
+        "country": "China",
+        "hdi": 0.511,
+        "ratio": 172.2113502935,
+        "ratio_norm": 0.4573509634
+    },
+    {
+        "year": 1992,
+        "code": "COL",
+        "medal_count": 1,
+        "country": "Colombia",
+        "hdi": 0.639,
+        "ratio": 1.5649452269,
+        "ratio_norm": 0.0007124512
+    },
+    {
+        "year": 1992,
+        "code": "CUB",
+        "medal_count": 69,
+        "country": "Cuba",
+        "hdi": 0.674,
+        "ratio": 102.3738872404,
+        "ratio_norm": 0.2704705236
+    },
+    {
+        "year": 1992,
+        "code": "DEN",
+        "medal_count": 14,
+        "country": "Denmark",
+        "hdi": 0.85,
+        "ratio": 16.4705882353,
+        "ratio_norm": 0.0405989676
+    },
+    {
+        "year": 1992,
+        "code": "ESP",
+        "medal_count": 70,
+        "country": "Spain",
+        "hdi": 0.781,
+        "ratio": 89.628681178,
+        "ratio_norm": 0.2363651938
+    },
+    {
+        "year": 1992,
+        "code": "EST",
+        "medal_count": 3,
+        "country": "Estonia",
+        "hdi": 0.722,
+        "ratio": 4.1551246537,
+        "ratio_norm": 0.0076436003
+    },
+    {
+        "year": 1992,
+        "code": "ETH",
+        "medal_count": 3,
+        "country": null,
+        "hdi": null,
+        "ratio": null,
+        "ratio_norm": null
+    },
+    {
+        "year": 1992,
+        "code": "EUN",
+        "medal_count": 279,
+        "country": "Russia",
+        "hdi": 0.744,
+        "ratio": 375.0,
+        "ratio_norm": 1.0
+    },
+    {
+        "year": 1992,
+        "code": "FIN",
+        "medal_count": 50,
+        "country": "Finland",
+        "hdi": 0.833,
+        "ratio": 60.0240096038,
+        "ratio_norm": 0.1571450474
+    },
+    {
+        "year": 1992,
+        "code": "FRA",
+        "medal_count": 80,
+        "country": "France",
+        "hdi": 0.814,
+        "ratio": 98.2800982801,
+        "ratio_norm": 0.2595158147
+    },
+    {
+        "year": 1992,
+        "code": "GBR",
+        "medal_count": 53,
+        "country": "United Kingdom",
+        "hdi": 0.824,
+        "ratio": 64.3203883495,
+        "ratio_norm": 0.1686418733
+    },
+    {
+        "year": 1992,
+        "code": "GER",
+        "medal_count": 276,
+        "country": "Germany",
+        "hdi": 0.849,
+        "ratio": 325.0883392226,
+        "ratio_norm": 0.8664396914
+    },
+    {
+        "year": 1992,
+        "code": "GHA",
+        "medal_count": 20,
+        "country": "Ghana",
+        "hdi": 0.444,
+        "ratio": 45.045045045,
+        "ratio_norm": 0.1170623273
+    },
+    {
+        "year": 1992,
+        "code": "GRE",
+        "medal_count": 2,
+        "country": "Greece",
+        "hdi": 0.782,
+        "ratio": 2.557544757,
+        "ratio_norm": 0.003368582
+    },
+    {
+        "year": 1992,
+        "code": "HRV",
+        "medal_count": 15,
+        "country": null,
+        "hdi": null,
+        "ratio": null,
+        "ratio_norm": null
+    },
+    {
+        "year": 1992,
+        "code": "HUN",
+        "medal_count": 45,
+        "country": "Hungary",
+        "hdi": 0.722,
+        "ratio": 62.3268698061,
+        "ratio_norm": 0.1633073493
+    },
+    {
+        "year": 1992,
+        "code": "INA",
+        "medal_count": 6,
+        "country": "Indonesia",
+        "hdi": 0.545,
+        "ratio": 11.0091743119,
+        "ratio_norm": 0.0259845846
+    },
+    {
+        "year": 1992,
+        "code": "IRI",
+        "medal_count": 3,
+        "country": "Iran",
+        "hdi": 0.652,
+        "ratio": 4.6012269939,
+        "ratio_norm": 0.0088373407
+    },
+    {
+        "year": 1992,
+        "code": "IRL",
+        "medal_count": 2,
+        "country": "Ireland",
+        "hdi": 0.787,
+        "ratio": 2.541296061,
+        "ratio_norm": 0.0033251015
+    },
+    {
+        "year": 1992,
+        "code": "ISR",
+        "medal_count": 2,
+        "country": "Israel",
+        "hdi": 0.794,
+        "ratio": 2.5188916877,
+        "ratio_norm": 0.0032651489
+    },
+    {
+        "year": 1992,
+        "code": "ITA",
+        "medal_count": 98,
+        "country": "Italy",
+        "hdi": 0.8,
+        "ratio": 122.5,
+        "ratio_norm": 0.3243266725
+    },
+    {
+        "year": 1992,
+        "code": "JAM",
+        "medal_count": 4,
+        "country": "Jamaica",
+        "hdi": 0.664,
+        "ratio": 6.0240963855,
+        "ratio_norm": 0.0126448452
+    },
+    {
+        "year": 1992,
+        "code": "JPN",
+        "medal_count": 69,
+        "country": "Japan",
+        "hdi": 0.859,
+        "ratio": 80.3259604191,
+        "ratio_norm": 0.2114717273
+    },
+    {
+        "year": 1992,
+        "code": "KAZ",
+        "medal_count": 3,
+        "country": "Kazakhstan",
+        "hdi": 0.68,
+        "ratio": 4.4117647059,
+        "ratio_norm": 0.0083303521
+    },
+    {
+        "year": 1992,
+        "code": "KEN",
+        "medal_count": 8,
+        "country": "Kenya",
+        "hdi": 0.484,
+        "ratio": 16.5289256198,
+        "ratio_norm": 0.0407550746
+    },
+    {
+        "year": 1992,
+        "code": "KOR",
+        "medal_count": 65,
+        "country": "South Korea",
+        "hdi": 0.759,
+        "ratio": 85.6389986825,
+        "ratio_norm": 0.2256890668
+    },
+    {
+        "year": 1992,
+        "code": "LAT",
+        "medal_count": 3,
+        "country": "Latvia",
+        "hdi": 0.709,
+        "ratio": 4.2313117066,
+        "ratio_norm": 0.0078474718
+    },
+    {
+        "year": 1992,
+        "code": "LTU",
+        "medal_count": 13,
+        "country": "Lithuania",
+        "hdi": 0.723,
+        "ratio": 17.9806362379,
+        "ratio_norm": 0.0446397564
+    },
+    {
+        "year": 1992,
+        "code": "LUX",
+        "medal_count": 2,
+        "country": "Luxembourg",
+        "hdi": 0.801,
+        "ratio": 2.4968789014,
+        "ratio_norm": 0.0032062441
+    },
+    {
+        "year": 1992,
+        "code": "MAR",
+        "medal_count": 3,
+        "country": "Morocco",
+        "hdi": 0.461,
+        "ratio": 6.5075921909,
+        "ratio_norm": 0.0139386481
+    },
+    {
+        "year": 1992,
+        "code": "MAS",
+        "medal_count": 2,
+        "country": "Malaysia",
+        "hdi": 0.67,
+        "ratio": 2.9850746269,
+        "ratio_norm": 0.0045126237
+    },
+    {
+        "year": 1992,
+        "code": "MEX",
+        "medal_count": 1,
+        "country": "Mexico",
+        "hdi": 0.672,
+        "ratio": 1.4880952381,
+        "ratio_norm": 0.0005068057
+    },
+    {
+        "year": 1992,
+        "code": "MGL",
+        "medal_count": 2,
+        "country": "Mongolia",
+        "hdi": 0.581,
+        "ratio": 3.4423407917,
+        "ratio_norm": 0.0057362377
+    },
+    {
+        "year": 1992,
+        "code": "NAM",
+        "medal_count": 2,
+        "country": "Namibia",
+        "hdi": 0.603,
+        "ratio": 3.3167495854,
+        "ratio_norm": 0.005400164
+    },
+    {
+        "year": 1992,
+        "code": "NED",
+        "medal_count": 41,
+        "country": "Netherlands",
+        "hdi": 0.861,
+        "ratio": 47.619047619,
+        "ratio_norm": 0.1239501882
+    },
+    {
+        "year": 1992,
+        "code": "NGR",
+        "medal_count": 11,
+        "country": "Nigeria",
+        "hdi": 0.388,
+        "ratio": 28.3505154639,
+        "ratio_norm": 0.0723888685
+    },
+    {
+        "year": 1992,
+        "code": "NOR",
+        "medal_count": 85,
+        "country": "Norway",
+        "hdi": 0.868,
+        "ratio": 97.9262672811,
+        "ratio_norm": 0.2585689863
+    },
+    {
+        "year": 1992,
+        "code": "NZL",
+        "medal_count": 16,
+        "country": "New Zealand",
+        "hdi": 0.822,
+        "ratio": 19.4647201946,
+        "ratio_norm": 0.0486110671
+    },
+    {
+        "year": 1992,
+        "code": "PAK",
+        "medal_count": 16,
+        "country": "Pakistan",
+        "hdi": 0.405,
+        "ratio": 39.5061728395,
+        "ratio_norm": 0.102240671
+    },
+    {
+        "year": 1992,
+        "code": "PER",
+        "medal_count": 1,
+        "country": "Peru",
+        "hdi": 0.629,
+        "ratio": 1.5898251192,
+        "ratio_norm": 0.0007790281
+    },
+    {
+        "year": 1992,
+        "code": "PHI",
+        "medal_count": 1,
+        "country": "Philippines",
+        "hdi": 0.599,
+        "ratio": 1.6694490818,
+        "ratio_norm": 0.0009920966
+    },
+    {
+        "year": 1992,
+        "code": "POL",
+        "medal_count": 46,
+        "country": "Poland",
+        "hdi": 0.724,
+        "ratio": 63.5359116022,
+        "ratio_norm": 0.1665426653
+    },
+    {
+        "year": 1992,
+        "code": "QAT",
+        "medal_count": 1,
+        "country": "Qatar",
+        "hdi": 0.77,
+        "ratio": 1.2987012987,
+        "ratio_norm": 0.0
+    },
+    {
+        "year": 1992,
+        "code": "ROU",
+        "medal_count": 53,
+        "country": "Romania",
+        "hdi": 0.694,
+        "ratio": 76.3688760807,
+        "ratio_norm": 0.2008828309
+    },
+    {
+        "year": 1992,
+        "code": "RSA",
+        "medal_count": 3,
+        "country": "South Africa",
+        "hdi": 0.645,
+        "ratio": 4.6511627907,
+        "ratio_norm": 0.0089709656
+    },
+    {
+        "year": 1992,
+        "code": "RUS",
+        "medal_count": 36,
+        "country": "Russia",
+        "hdi": 0.744,
+        "ratio": 48.3870967742,
+        "ratio_norm": 0.1260054371
+    },
+    {
+        "year": 1992,
+        "code": "SLO",
+        "medal_count": 9,
+        "country": "Slovenia",
+        "hdi": 0.741,
+        "ratio": 12.1457489879,
+        "ratio_norm": 0.0290259834
+    },
+    {
+        "year": 1992,
+        "code": "SUI",
+        "medal_count": 24,
+        "country": "Switzerland",
+        "hdi": 0.863,
+        "ratio": 27.8099652375,
+        "ratio_norm": 0.0709423918
+    },
+    {
+        "year": 1992,
+        "code": "SUR",
+        "medal_count": 1,
+        "country": null,
+        "hdi": null,
+        "ratio": null,
+        "ratio_norm": null
+    },
+    {
+        "year": 1992,
+        "code": "SWE",
+        "medal_count": 66,
+        "country": "Sweden",
+        "hdi": 0.829,
+        "ratio": 79.6139927624,
+        "ratio_norm": 0.2095665488
+    },
+    {
+        "year": 1992,
+        "code": "THA",
+        "medal_count": 1,
+        "country": "Thailand",
+        "hdi": 0.603,
+        "ratio": 1.6583747927,
+        "ratio_norm": 0.0009624625
+    },
+    {
+        "year": 1992,
+        "code": "TUR",
+        "medal_count": 6,
+        "country": "Turkey",
+        "hdi": 0.608,
+        "ratio": 9.8684210526,
+        "ratio_norm": 0.0229320042
+    },
+    {
+        "year": 1992,
+        "code": "UKR",
+        "medal_count": 2,
+        "country": "Ukraine",
+        "hdi": 0.733,
+        "ratio": 2.7285129604,
+        "ratio_norm": 0.0038260816
+    },
+    {
+        "year": 1992,
+        "code": "USA",
+        "medal_count": 257,
+        "country": "United States",
+        "hdi": 0.882,
+        "ratio": 291.3832199546,
+        "ratio_norm": 0.7762470178
+    },
+    {
+        "year": 1992,
+        "code": "UZB",
+        "medal_count": 1,
+        "country": null,
+        "hdi": null,
+        "ratio": null,
+        "ratio_norm": null
+    },
+    {
+        "year": 1996,
+        "code": "ALG",
+        "medal_count": 3,
+        "country": "Algeria",
+        "hdi": 0.615,
+        "ratio": 4.8780487805,
+        "ratio_norm": 0.0111407794
+    },
+    {
+        "year": 1996,
+        "code": "ARG",
+        "medal_count": 20,
+        "country": "Argentina",
+        "hdi": 0.76,
+        "ratio": 26.3157894737,
+        "ratio_norm": 0.0765018386
+    },
+    {
+        "year": 1996,
+        "code": "ARM",
+        "medal_count": 2,
+        "country": "Armenia",
+        "hdi": 0.635,
+        "ratio": 3.1496062992,
+        "ratio_norm": 0.0058709688
+    },
+    {
+        "year": 1996,
+        "code": "AUS",
+        "medal_count": 133,
+        "country": "Australia",
+        "hdi": 0.884,
+        "ratio": 150.4524886878,
+        "ratio_norm": 0.4549795091
+    },
+    {
+        "year": 1996,
+        "code": "AUT",
+        "medal_count": 23,
+        "country": "Austria",
+        "hdi": 0.861,
+        "ratio": 26.7131242741,
+        "ratio_norm": 0.077713264
+    },
+    {
+        "year": 1996,
+        "code": "AZE",
+        "medal_count": 1,
+        "country": "Azerbaijan",
+        "hdi": 0.622,
+        "ratio": 1.6077170418,
+        "ratio_norm": 0.0011699364
+    },
+    {
+        "year": 1996,
+        "code": "BAH",
+        "medal_count": 5,
+        "country": "Bahamas",
+        "hdi": 0.779,
+        "ratio": 6.4184852375,
+        "ratio_norm": 0.0158373824
+    },
+    {
+        "year": 1996,
+        "code": "BDI",
+        "medal_count": 1,
+        "country": "Burundi",
+        "hdi": 0.292,
+        "ratio": 3.4246575342,
+        "ratio_norm": 0.0067095665
+    },
+    {
+        "year": 1996,
+        "code": "BEL",
+        "medal_count": 7,
+        "country": "Belgium",
+        "hdi": 0.881,
+        "ratio": 7.9455164586,
+        "ratio_norm": 0.0204931146
+    },
+    {
+        "year": 1996,
+        "code": "BLR",
+        "medal_count": 25,
+        "country": "Belarus",
+        "hdi": 0.697,
+        "ratio": 35.8680057389,
+        "ratio_norm": 0.1056253821
+    },
+    {
+        "year": 1996,
+        "code": "BRA",
+        "medal_count": 63,
+        "country": "Brazil",
+        "hdi": 0.671,
+        "ratio": 93.8897168405,
+        "ratio_norm": 0.2825265096
+    },
+    {
+        "year": 1996,
+        "code": "BUL",
+        "medal_count": 22,
+        "country": "Bulgaria",
+        "hdi": 0.718,
+        "ratio": 30.6406685237,
+        "ratio_norm": 0.0896878679
+    },
+    {
+        "year": 1996,
+        "code": "CAN",
+        "medal_count": 99,
+        "country": "Canada",
+        "hdi": 0.884,
+        "ratio": 111.9909502262,
+        "ratio_norm": 0.3377149647
+    },
+    {
+        "year": 1996,
+        "code": "CHN",
+        "medal_count": 120,
+        "country": "China",
+        "hdi": 0.555,
+        "ratio": 216.2162162162,
+        "ratio_norm": 0.6554851013
+    },
+    {
+        "year": 1996,
+        "code": "CRC",
+        "medal_count": 1,
+        "country": "Costa Rica",
+        "hdi": 0.707,
+        "ratio": 1.414427157,
+        "ratio_norm": 0.0005806191
+    },
+    {
+        "year": 1996,
+        "code": "CUB",
+        "medal_count": 55,
+        "country": "Cuba",
+        "hdi": 0.675,
+        "ratio": 81.4814814815,
+        "ratio_norm": 0.2446953119
+    },
+    {
+        "year": 1996,
+        "code": "CZE",
+        "medal_count": 36,
+        "country": "Czechia",
+        "hdi": 0.793,
+        "ratio": 45.3972257251,
+        "ratio_norm": 0.1346788128
+    },
+    {
+        "year": 1996,
+        "code": "DEN",
+        "medal_count": 28,
+        "country": "Denmark",
+        "hdi": 0.87,
+        "ratio": 32.183908046,
+        "ratio_norm": 0.0943930172
+    },
+    {
+        "year": 1996,
+        "code": "ECU",
+        "medal_count": 1,
+        "country": "Ecuador",
+        "hdi": 0.677,
+        "ratio": 1.4771048744,
+        "ratio_norm": 0.0007717158
+    },
+    {
+        "year": 1996,
+        "code": "ESP",
+        "medal_count": 66,
+        "country": "Spain",
+        "hdi": 0.811,
+        "ratio": 81.3810110974,
+        "ratio_norm": 0.2443889899
+    },
+    {
+        "year": 1996,
+        "code": "ETH",
+        "medal_count": 3,
+        "country": null,
+        "hdi": null,
+        "ratio": null,
+        "ratio_norm": null
+    },
+    {
+        "year": 1996,
+        "code": "FIN",
+        "medal_count": 62,
+        "country": "Finland",
+        "hdi": 0.863,
+        "ratio": 71.842410197,
+        "ratio_norm": 0.215306958
+    },
+    {
+        "year": 1996,
+        "code": "FRA",
+        "medal_count": 66,
+        "country": "France",
+        "hdi": 0.842,
+        "ratio": 78.3847980998,
+        "ratio_norm": 0.2352539016
+    },
+    {
+        "year": 1996,
+        "code": "GBR",
+        "medal_count": 30,
+        "country": "United Kingdom",
+        "hdi": 0.841,
+        "ratio": 35.6718192628,
+        "ratio_norm": 0.1050272335
+    },
+    {
+        "year": 1996,
+        "code": "GEO",
+        "medal_count": 2,
+        "country": null,
+        "hdi": null,
+        "ratio": null,
+        "ratio_norm": null
+    },
+    {
+        "year": 1996,
+        "code": "GER",
+        "medal_count": 168,
+        "country": "Germany",
+        "hdi": 0.875,
+        "ratio": 192.0,
+        "ratio_norm": 0.5816528087
+    },
+    {
+        "year": 1996,
+        "code": "GRE",
+        "medal_count": 8,
+        "country": "Greece",
+        "hdi": 0.796,
+        "ratio": 10.0502512563,
+        "ratio_norm": 0.0269101945
+    },
+    {
+        "year": 1996,
+        "code": "HKG",
+        "medal_count": 1,
+        "country": "Hong Kong",
+        "hdi": 0.808,
+        "ratio": 1.2376237624,
+        "ratio_norm": 0.000041567
+    },
+    {
+        "year": 1996,
+        "code": "HRV",
+        "medal_count": 28,
+        "country": "Croatia",
+        "hdi": 0.725,
+        "ratio": 38.6206896552,
+        "ratio_norm": 0.11401798
+    },
+    {
+        "year": 1996,
+        "code": "HUN",
+        "medal_count": 43,
+        "country": "Hungary",
+        "hdi": 0.752,
+        "ratio": 57.1808510638,
+        "ratio_norm": 0.1706056507
+    },
+    {
+        "year": 1996,
+        "code": "INA",
+        "medal_count": 6,
+        "country": "Indonesia",
+        "hdi": 0.585,
+        "ratio": 10.2564102564,
+        "ratio_norm": 0.0275387482
+    },
+    {
+        "year": 1996,
+        "code": "IND",
+        "medal_count": 1,
+        "country": "India",
+        "hdi": 0.476,
+        "ratio": 2.1008403361,
+        "ratio_norm": 0.0026734092
+    },
+    {
+        "year": 1996,
+        "code": "IRI",
+        "medal_count": 3,
+        "country": "Iran",
+        "hdi": 0.681,
+        "ratio": 4.4052863436,
+        "ratio_norm": 0.0096993843
+    },
+    {
+        "year": 1996,
+        "code": "IRL",
+        "medal_count": 4,
+        "country": "Ireland",
+        "hdi": 0.816,
+        "ratio": 4.9019607843,
+        "ratio_norm": 0.0112136841
+    },
+    {
+        "year": 1996,
+        "code": "ISR",
+        "medal_count": 1,
+        "country": "Israel",
+        "hdi": 0.817,
+        "ratio": 1.2239902081,
+        "ratio_norm": 0.0
+    },
+    {
+        "year": 1996,
+        "code": "ITA",
+        "medal_count": 88,
+        "country": "Italy",
+        "hdi": 0.829,
+        "ratio": 106.1519903498,
+        "ratio_norm": 0.3199126875
+    },
+    {
+        "year": 1996,
+        "code": "JAM",
+        "medal_count": 16,
+        "country": "Jamaica",
+        "hdi": 0.664,
+        "ratio": 24.0963855422,
+        "ratio_norm": 0.0697351465
+    },
+    {
+        "year": 1996,
+        "code": "JPN",
+        "medal_count": 55,
+        "country": "Japan",
+        "hdi": 0.88,
+        "ratio": 62.5,
+        "ratio_norm": 0.1868230877
+    },
+    {
+        "year": 1996,
+        "code": "KAZ",
+        "medal_count": 13,
+        "country": "Kazakhstan",
+        "hdi": 0.669,
+        "ratio": 19.4319880419,
+        "ratio_norm": 0.0555139668
+    },
+    {
+        "year": 1996,
+        "code": "KEN",
+        "medal_count": 8,
+        "country": "Kenya",
+        "hdi": 0.491,
+        "ratio": 16.2932790224,
+        "ratio_norm": 0.0459444255
+    },
+    {
+        "year": 1996,
+        "code": "KOR",
+        "medal_count": 78,
+        "country": "South Korea",
+        "hdi": 0.801,
+        "ratio": 97.3782771536,
+        "ratio_norm": 0.293162705
+    },
+    {
+        "year": 1996,
+        "code": "LAT",
+        "medal_count": 1,
+        "country": "Latvia",
+        "hdi": 0.714,
+        "ratio": 1.4005602241,
+        "ratio_norm": 0.0005383405
+    },
+    {
+        "year": 1996,
+        "code": "LTU",
+        "medal_count": 11,
+        "country": "Lithuania",
+        "hdi": 0.723,
+        "ratio": 15.214384509,
+        "ratio_norm": 0.0426550076
+    },
+    {
+        "year": 1996,
+        "code": "MAR",
+        "medal_count": 2,
+        "country": "Morocco",
+        "hdi": 0.495,
+        "ratio": 4.0404040404,
+        "ratio_norm": 0.0085869026
+    },
+    {
+        "year": 1996,
+        "code": "MAS",
+        "medal_count": 3,
+        "country": "Malaysia",
+        "hdi": 0.701,
+        "ratio": 4.2796005706,
+        "ratio_norm": 0.0093161837
+    },
+    {
+        "year": 1996,
+        "code": "MDA",
+        "medal_count": 3,
+        "country": null,
+        "hdi": null,
+        "ratio": null,
+        "ratio_norm": null
+    },
+    {
+        "year": 1996,
+        "code": "MEX",
+        "medal_count": 1,
+        "country": "Mexico",
+        "hdi": 0.687,
+        "ratio": 1.4556040757,
+        "ratio_norm": 0.0007061625
+    },
+    {
+        "year": 1996,
+        "code": "MGL",
+        "medal_count": 1,
+        "country": "Mongolia",
+        "hdi": 0.578,
+        "ratio": 1.7301038062,
+        "ratio_norm": 0.0015430787
+    },
+    {
+        "year": 1996,
+        "code": "MOZ",
+        "medal_count": 1,
+        "country": "Mozambique",
+        "hdi": 0.269,
+        "ratio": 3.717472119,
+        "ratio_norm": 0.0076023225
+    },
+    {
+        "year": 1996,
+        "code": "NAM",
+        "medal_count": 2,
+        "country": "Namibia",
+        "hdi": 0.587,
+        "ratio": 3.4071550256,
+        "ratio_norm": 0.0066562035
+    },
+    {
+        "year": 1996,
+        "code": "NED",
+        "medal_count": 84,
+        "country": "Netherlands",
+        "hdi": 0.89,
+        "ratio": 94.3820224719,
+        "ratio_norm": 0.2840274895
+    },
+    {
+        "year": 1996,
+        "code": "NGR",
+        "medal_count": 24,
+        "country": "Nigeria",
+        "hdi": 0.408,
+        "ratio": 58.8235294118,
+        "ratio_norm": 0.1756139768
+    },
+    {
+        "year": 1996,
+        "code": "NOR",
+        "medal_count": 67,
+        "country": "Norway",
+        "hdi": 0.894,
+        "ratio": 74.9440715884,
+        "ratio_norm": 0.2247635457
+    },
+    {
+        "year": 1996,
+        "code": "NZL",
+        "medal_count": 9,
+        "country": "New Zealand",
+        "hdi": 0.862,
+        "ratio": 10.4408352668,
+        "ratio_norm": 0.0281010376
+    },
+    {
+        "year": 1996,
+        "code": "PHI",
+        "medal_count": 1,
+        "country": "Philippines",
+        "hdi": 0.619,
+        "ratio": 1.6155088853,
+        "ratio_norm": 0.0011936927
+    },
+    {
+        "year": 1996,
+        "code": "POL",
+        "medal_count": 22,
+        "country": "Poland",
+        "hdi": 0.763,
+        "ratio": 28.8335517693,
+        "ratio_norm": 0.0841781891
+    },
+    {
+        "year": 1996,
+        "code": "POR",
+        "medal_count": 3,
+        "country": "Portugal",
+        "hdi": 0.781,
+        "ratio": 3.8412291933,
+        "ratio_norm": 0.0079796428
+    },
+    {
+        "year": 1996,
+        "code": "ROU",
+        "medal_count": 38,
+        "country": "Romania",
+        "hdi": 0.707,
+        "ratio": 53.7482319661,
+        "ratio_norm": 0.1601400133
+    },
+    {
+        "year": 1996,
+        "code": "RSA",
+        "medal_count": 5,
+        "country": "South Africa",
+        "hdi": 0.649,
+        "ratio": 7.7041602465,
+        "ratio_norm": 0.0197572489
+    },
+    {
+        "year": 1996,
+        "code": "RUS",
+        "medal_count": 167,
+        "country": "Russia",
+        "hdi": 0.723,
+        "ratio": 230.9820193638,
+        "ratio_norm": 0.700504236
+    },
+    {
+        "year": 1996,
+        "code": "SCG",
+        "medal_count": 26,
+        "country": "Serbia",
+        "hdi": 0.692,
+        "ratio": 37.5722543353,
+        "ratio_norm": 0.1108214285
+    },
+    {
+        "year": 1996,
+        "code": "SLO",
+        "medal_count": 2,
+        "country": "Slovenia",
+        "hdi": 0.778,
+        "ratio": 2.5706940874,
+        "ratio_norm": 0.004105936
+    },
+    {
+        "year": 1996,
+        "code": "SUI",
+        "medal_count": 25,
+        "country": "Switzerland",
+        "hdi": 0.875,
+        "ratio": 28.5714285714,
+        "ratio_norm": 0.0833790074
+    },
+    {
+        "year": 1996,
+        "code": "SVK",
+        "medal_count": 3,
+        "country": "Slovakia",
+        "hdi": 0.74,
+        "ratio": 4.0540540541,
+        "ratio_norm": 0.0086285198
+    },
+    {
+        "year": 1996,
+        "code": "SWE",
+        "medal_count": 38,
+        "country": "Sweden",
+        "hdi": 0.877,
+        "ratio": 43.3295324971,
+        "ratio_norm": 0.1283746681
+    },
+    {
+        "year": 1996,
+        "code": "SYR",
+        "medal_count": 1,
+        "country": "Syria",
+        "hdi": 0.59,
+        "ratio": 1.6949152542,
+        "ratio_norm": 0.0014357931
+    },
+    {
+        "year": 1996,
+        "code": "TGA",
+        "medal_count": 1,
+        "country": "Tonga",
+        "hdi": 0.678,
+        "ratio": 1.4749262537,
+        "ratio_norm": 0.0007650734
+    },
+    {
+        "year": 1996,
+        "code": "THA",
+        "medal_count": 2,
+        "country": "Thailand",
+        "hdi": 0.634,
+        "ratio": 3.1545741325,
+        "ratio_norm": 0.0058861152
+    },
+    {
+        "year": 1996,
+        "code": "TTO",
+        "medal_count": 2,
+        "country": "Trinidad and Tobago",
+        "hdi": 0.684,
+        "ratio": 2.9239766082,
+        "ratio_norm": 0.0051830514
+    },
+    {
+        "year": 1996,
+        "code": "TUN",
+        "medal_count": 1,
+        "country": "Tunisia",
+        "hdi": 0.616,
+        "ratio": 1.6233766234,
+        "ratio_norm": 0.0012176805
+    },
+    {
+        "year": 1996,
+        "code": "TUR",
+        "medal_count": 6,
+        "country": "Turkey",
+        "hdi": 0.63,
+        "ratio": 9.5238095238,
+        "ratio_norm": 0.0253051378
+    },
+    {
+        "year": 1996,
+        "code": "UGA",
+        "medal_count": 1,
+        "country": "Uganda",
+        "hdi": 0.367,
+        "ratio": 2.7247956403,
+        "ratio_norm": 0.0045757729
+    },
+    {
+        "year": 1996,
+        "code": "UKR",
+        "medal_count": 35,
+        "country": "Ukraine",
+        "hdi": 0.701,
+        "ratio": 49.9286733238,
+        "ratio_norm": 0.1484946444
+    },
+    {
+        "year": 1996,
+        "code": "USA",
+        "medal_count": 293,
+        "country": "United States",
+        "hdi": 0.89,
+        "ratio": 329.2134831461,
+        "ratio_norm": 1.0
+    },
+    {
+        "year": 1996,
+        "code": "UZB",
+        "medal_count": 2,
+        "country": null,
+        "hdi": null,
+        "ratio": null,
+        "ratio_norm": null
+    },
+    {
+        "year": 1996,
+        "code": "ZAM",
+        "medal_count": 1,
+        "country": "Zambia",
+        "hdi": 0.415,
+        "ratio": 2.4096385542,
+        "ratio_norm": 0.0036148973
+    },
+    {
+        "year": 2000,
+        "code": "ALG",
+        "medal_count": 5,
+        "country": "Algeria",
+        "hdi": 0.651,
+        "ratio": 7.6804915515,
+        "ratio_norm": 0.0181532703
+    },
+    {
+        "year": 2000,
+        "code": "ARG",
+        "medal_count": 20,
+        "country": "Argentina",
+        "hdi": 0.789,
+        "ratio": 25.3485424588,
+        "ratio_norm": 0.0669573655
+    },
+    {
+        "year": 2000,
+        "code": "ARM",
+        "medal_count": 1,
+        "country": "Armenia",
+        "hdi": 0.667,
+        "ratio": 1.4992503748,
+        "ratio_norm": 0.0010789545
+    },
+    {
+        "year": 2000,
+        "code": "AUS",
+        "medal_count": 185,
+        "country": "Australia",
+        "hdi": 0.897,
+        "ratio": 206.24303233,
+        "ratio_norm": 0.5666385094
+    },
+    {
+        "year": 2000,
+        "code": "AUT",
+        "medal_count": 24,
+        "country": "Austria",
+        "hdi": 0.879,
+        "ratio": 27.3037542662,
+        "ratio_norm": 0.072358207
+    },
+    {
+        "year": 2000,
+        "code": "AZE",
+        "medal_count": 3,
+        "country": "Azerbaijan",
+        "hdi": 0.652,
+        "ratio": 4.6012269939,
+        "ratio_norm": 0.0096474809
+    },
+    {
+        "year": 2000,
+        "code": "BAH",
+        "medal_count": 11,
+        "country": "Bahamas",
+        "hdi": 0.787,
+        "ratio": 13.9771283355,
+        "ratio_norm": 0.0355463412
+    },
+    {
+        "year": 2000,
+        "code": "BAR",
+        "medal_count": 1,
+        "country": "Barbados",
+        "hdi": 0.762,
+        "ratio": 1.312335958,
+        "ratio_norm": 0.0005626446
+    },
+    {
+        "year": 2000,
+        "code": "BEL",
+        "medal_count": 7,
+        "country": "Belgium",
+        "hdi": 0.894,
+        "ratio": 7.8299776286,
+        "ratio_norm": 0.0185661927
+    },
+    {
+        "year": 2000,
+        "code": "BLR",
+        "medal_count": 23,
+        "country": "Belarus",
+        "hdi": 0.724,
+        "ratio": 31.7679558011,
+        "ratio_norm": 0.0846895794
+    },
+    {
+        "year": 2000,
+        "code": "BRA",
+        "medal_count": 48,
+        "country": "Brazil",
+        "hdi": 0.69,
+        "ratio": 69.5652173913,
+        "ratio_norm": 0.1890961809
+    },
+    {
+        "year": 2000,
+        "code": "BUL",
+        "medal_count": 16,
+        "country": "Bulgaria",
+        "hdi": 0.733,
+        "ratio": 21.8281036835,
+        "ratio_norm": 0.0572329295
+    },
+    {
+        "year": 2000,
+        "code": "CAN",
+        "medal_count": 105,
+        "country": "Canada",
+        "hdi": 0.894,
+        "ratio": 117.4496644295,
+        "ratio_norm": 0.3213664081
+    },
+    {
+        "year": 2000,
+        "code": "CHI",
+        "medal_count": 17,
+        "country": "Chile",
+        "hdi": 0.771,
+        "ratio": 22.0492866407,
+        "ratio_norm": 0.0578438987
+    },
+    {
+        "year": 2000,
+        "code": "CHN",
+        "medal_count": 95,
+        "country": "China",
+        "hdi": 0.598,
+        "ratio": 158.8628762542,
+        "ratio_norm": 0.4357612748
+    },
+    {
+        "year": 2000,
+        "code": "CMR",
+        "medal_count": 18,
+        "country": "Cameroon",
+        "hdi": 0.439,
+        "ratio": 41.0022779043,
+        "ratio_norm": 0.1101973582
+    },
+    {
+        "year": 2000,
+        "code": "COL",
+        "medal_count": 1,
+        "country": "Colombia",
+        "hdi": 0.679,
+        "ratio": 1.4727540501,
+        "ratio_norm": 0.0010057642
+    },
+    {
+        "year": 2000,
+        "code": "CRC",
+        "medal_count": 2,
+        "country": "Costa Rica",
+        "hdi": 0.72,
+        "ratio": 2.7777777778,
+        "ratio_norm": 0.0046106045
+    },
+    {
+        "year": 2000,
+        "code": "CUB",
+        "medal_count": 65,
+        "country": "Cuba",
+        "hdi": 0.697,
+        "ratio": 93.2568149211,
+        "ratio_norm": 0.2545389955
+    },
+    {
+        "year": 2000,
+        "code": "CZE",
+        "medal_count": 12,
+        "country": "Czechia",
+        "hdi": 0.817,
+        "ratio": 14.6878824969,
+        "ratio_norm": 0.0375096428
+    },
+    {
+        "year": 2000,
+        "code": "DEN",
+        "medal_count": 25,
+        "country": "Denmark",
+        "hdi": 0.896,
+        "ratio": 27.9017857143,
+        "ratio_norm": 0.074010137
+    },
+    {
+        "year": 2000,
+        "code": "ESP",
+        "medal_count": 42,
+        "country": "Spain",
+        "hdi": 0.833,
+        "ratio": 50.4201680672,
+        "ratio_norm": 0.1362122033
+    },
+    {
+        "year": 2000,
+        "code": "EST",
+        "medal_count": 6,
+        "country": "Estonia",
+        "hdi": 0.793,
+        "ratio": 7.5662042875,
+        "ratio_norm": 0.017837577
+    },
+    {
+        "year": 2000,
+        "code": "ETH",
+        "medal_count": 8,
+        "country": "Ethiopia",
+        "hdi": 0.293,
+        "ratio": 27.3037542662,
+        "ratio_norm": 0.072358207
+    },
+    {
+        "year": 2000,
+        "code": "FIN",
+        "medal_count": 18,
+        "country": "Finland",
+        "hdi": 0.898,
+        "ratio": 20.0445434298,
+        "ratio_norm": 0.0523062376
+    },
+    {
+        "year": 2000,
+        "code": "FRA",
+        "medal_count": 81,
+        "country": "France",
+        "hdi": 0.852,
+        "ratio": 95.0704225352,
+        "ratio_norm": 0.2595486866
+    },
+    {
+        "year": 2000,
+        "code": "GBR",
+        "medal_count": 60,
+        "country": "United Kingdom",
+        "hdi": 0.87,
+        "ratio": 68.9655172414,
+        "ratio_norm": 0.1874396415
+    },
+    {
+        "year": 2000,
+        "code": "GEO",
+        "medal_count": 6,
+        "country": "Georgia",
+        "hdi": 0.705,
+        "ratio": 8.5106382979,
+        "ratio_norm": 0.0204463677
+    },
+    {
+        "year": 2000,
+        "code": "GER",
+        "medal_count": 179,
+        "country": "Germany",
+        "hdi": 0.897,
+        "ratio": 199.5540691193,
+        "ratio_norm": 0.5481617234
+    },
+    {
+        "year": 2000,
+        "code": "GRE",
+        "medal_count": 18,
+        "country": "Greece",
+        "hdi": 0.828,
+        "ratio": 21.7391304348,
+        "ratio_norm": 0.0569871606
+    },
+    {
+        "year": 2000,
+        "code": "HRV",
+        "medal_count": 14,
+        "country": "Croatia",
+        "hdi": 0.769,
+        "ratio": 18.2054616385,
+        "ratio_norm": 0.0472261796
+    },
+    {
+        "year": 2000,
+        "code": "HUN",
+        "medal_count": 53,
+        "country": "Hungary",
+        "hdi": 0.781,
+        "ratio": 67.861715749,
+        "ratio_norm": 0.1843906332
+    },
+    {
+        "year": 2000,
+        "code": "INA",
+        "medal_count": 8,
+        "country": "Indonesia",
+        "hdi": 0.6,
+        "ratio": 13.3333333333,
+        "ratio_norm": 0.0337679994
+    },
+    {
+        "year": 2000,
+        "code": "IND",
+        "medal_count": 1,
+        "country": "India",
+        "hdi": 0.501,
+        "ratio": 1.996007984,
+        "ratio_norm": 0.0024511378
+    },
+    {
+        "year": 2000,
+        "code": "IRI",
+        "medal_count": 4,
+        "country": "Iran",
+        "hdi": 0.71,
+        "ratio": 5.6338028169,
+        "ratio_norm": 0.012499744
+    },
+    {
+        "year": 2000,
+        "code": "IRL",
+        "medal_count": 1,
+        "country": "Ireland",
+        "hdi": 0.869,
+        "ratio": 1.1507479862,
+        "ratio_norm": 0.0001162934
+    },
+    {
+        "year": 2000,
+        "code": "ISL",
+        "medal_count": 1,
+        "country": "Iceland",
+        "hdi": 0.902,
+        "ratio": 1.1086474501,
+        "ratio_norm": 0.0
+    },
+    {
+        "year": 2000,
+        "code": "ISR",
+        "medal_count": 1,
+        "country": "Israel",
+        "hdi": 0.839,
+        "ratio": 1.1918951132,
+        "ratio_norm": 0.0002299533
+    },
+    {
+        "year": 2000,
+        "code": "ITA",
+        "medal_count": 86,
+        "country": "Italy",
+        "hdi": 0.849,
+        "ratio": 101.2956419317,
+        "ratio_norm": 0.2767444826
+    },
+    {
+        "year": 2000,
+        "code": "JAM",
+        "medal_count": 23,
+        "country": "Jamaica",
+        "hdi": 0.659,
+        "ratio": 34.9013657056,
+        "ratio_norm": 0.0933449334
+    },
+    {
+        "year": 2000,
+        "code": "JPN",
+        "medal_count": 46,
+        "country": "Japan",
+        "hdi": 0.889,
+        "ratio": 51.7435320585,
+        "ratio_norm": 0.1398677046
+    },
+    {
+        "year": 2000,
+        "code": "KAZ",
+        "medal_count": 7,
+        "country": "Kazakhstan",
+        "hdi": 0.692,
+        "ratio": 10.1156069364,
+        "ratio_norm": 0.0248797397
+    },
+    {
+        "year": 2000,
+        "code": "KEN",
+        "medal_count": 7,
+        "country": "Kenya",
+        "hdi": 0.5,
+        "ratio": 14.0,
+        "ratio_norm": 0.0356095191
+    },
+    {
+        "year": 2000,
+        "code": "KGZ",
+        "medal_count": 1,
+        "country": "Kyrgyzstan",
+        "hdi": 0.627,
+        "ratio": 1.5948963317,
+        "ratio_norm": 0.0013431553
+    },
+    {
+        "year": 2000,
+        "code": "KOR",
+        "medal_count": 80,
+        "country": "South Korea",
+        "hdi": 0.83,
+        "ratio": 96.3855421687,
+        "ratio_norm": 0.2631814146
+    },
+    {
+        "year": 2000,
+        "code": "KSA",
+        "medal_count": 2,
+        "country": "Saudi Arabia",
+        "hdi": 0.737,
+        "ratio": 2.7137042062,
+        "ratio_norm": 0.0044336154
+    },
+    {
+        "year": 2000,
+        "code": "KUW",
+        "medal_count": 1,
+        "country": "Kuwait",
+        "hdi": 0.778,
+        "ratio": 1.2853470437,
+        "ratio_norm": 0.0004880937
+    },
+    {
+        "year": 2000,
+        "code": "LAT",
+        "medal_count": 3,
+        "country": "Latvia",
+        "hdi": 0.764,
+        "ratio": 3.9267015707,
+        "ratio_norm": 0.0077842532
+    },
+    {
+        "year": 2000,
+        "code": "LTU",
+        "medal_count": 17,
+        "country": "Lithuania",
+        "hdi": 0.778,
+        "ratio": 21.8508997429,
+        "ratio_norm": 0.0572958986
+    },
+    {
+        "year": 2000,
+        "code": "MAR",
+        "medal_count": 5,
+        "country": "Morocco",
+        "hdi": 0.528,
+        "ratio": 9.4696969697,
+        "ratio_norm": 0.0230955558
+    },
+    {
+        "year": 2000,
+        "code": "MDA",
+        "medal_count": 2,
+        "country": null,
+        "hdi": null,
+        "ratio": null,
+        "ratio_norm": null
+    },
+    {
+        "year": 2000,
+        "code": "MEX",
+        "medal_count": 6,
+        "country": "Mexico",
+        "hdi": 0.712,
+        "ratio": 8.4269662921,
+        "ratio_norm": 0.0202152422
+    },
+    {
+        "year": 2000,
+        "code": "MKD",
+        "medal_count": 1,
+        "country": "North Macedonia",
+        "hdi": 0.686,
+        "ratio": 1.4577259475,
+        "ratio_norm": 0.0009642524
+    },
+    {
+        "year": 2000,
+        "code": "MOZ",
+        "medal_count": 1,
+        "country": "Mozambique",
+        "hdi": 0.311,
+        "ratio": 3.2154340836,
+        "ratio_norm": 0.0058195336
+    },
+    {
+        "year": 2000,
+        "code": "NED",
+        "medal_count": 87,
+        "country": "Netherlands",
+        "hdi": 0.9,
+        "ratio": 96.6666666667,
+        "ratio_norm": 0.2639579591
+    },
+    {
+        "year": 2000,
+        "code": "NGR",
+        "medal_count": 8,
+        "country": "Nigeria",
+        "hdi": 0.435,
+        "ratio": 18.3908045977,
+        "ratio_norm": 0.0477381487
+    },
+    {
+        "year": 2000,
+        "code": "NOR",
+        "medal_count": 84,
+        "country": "Norway",
+        "hdi": 0.924,
+        "ratio": 90.9090909091,
+        "ratio_norm": 0.2480539255
+    },
+    {
+        "year": 2000,
+        "code": "NZL",
+        "medal_count": 4,
+        "country": "New Zealand",
+        "hdi": 0.896,
+        "ratio": 4.4642857143,
+        "ratio_norm": 0.0092692108
+    },
+    {
+        "year": 2000,
+        "code": "POL",
+        "medal_count": 26,
+        "country": "Poland",
+        "hdi": 0.801,
+        "ratio": 32.4594257179,
+        "ratio_norm": 0.0865996126
+    },
+    {
+        "year": 2000,
+        "code": "POR",
+        "medal_count": 2,
+        "country": "Portugal",
+        "hdi": 0.797,
+        "ratio": 2.5094102886,
+        "ratio_norm": 0.0038692985
+    },
+    {
+        "year": 2000,
+        "code": "QAT",
+        "medal_count": 1,
+        "country": "Qatar",
+        "hdi": 0.795,
+        "ratio": 1.2578616352,
+        "ratio_norm": 0.0004121713
+    },
+    {
+        "year": 2000,
+        "code": "ROU",
+        "medal_count": 46,
+        "country": "Romania",
+        "hdi": 0.73,
+        "ratio": 63.0136986301,
+        "ratio_norm": 0.1709990548
+    },
+    {
+        "year": 2000,
+        "code": "RSA",
+        "medal_count": 5,
+        "country": "South Africa",
+        "hdi": 0.618,
+        "ratio": 8.0906148867,
+        "ratio_norm": 0.0192861456
+    },
+    {
+        "year": 2000,
+        "code": "RUS",
+        "medal_count": 225,
+        "country": "Russia",
+        "hdi": 0.75,
+        "ratio": 300.0,
+        "ratio_norm": 0.8256214607
+    },
+    {
+        "year": 2000,
+        "code": "SCG",
+        "medal_count": 25,
+        "country": "Serbia",
+        "hdi": 0.701,
+        "ratio": 35.6633380884,
+        "ratio_norm": 0.0954497141
+    },
+    {
+        "year": 2000,
+        "code": "SLO",
+        "medal_count": 7,
+        "country": "Slovenia",
+        "hdi": 0.829,
+        "ratio": 8.4439083233,
+        "ratio_norm": 0.0202620409
+    },
+    {
+        "year": 2000,
+        "code": "SRI",
+        "medal_count": 1,
+        "country": "Sri Lanka",
+        "hdi": 0.702,
+        "ratio": 1.4245014245,
+        "ratio_norm": 0.000872477
+    },
+    {
+        "year": 2000,
+        "code": "SUI",
+        "medal_count": 38,
+        "country": "Switzerland",
+        "hdi": 0.892,
+        "ratio": 42.600896861,
+        "ratio_norm": 0.1146131906
+    },
+    {
+        "year": 2000,
+        "code": "SVK",
+        "medal_count": 6,
+        "country": "Slovakia",
+        "hdi": 0.774,
+        "ratio": 7.7519379845,
+        "ratio_norm": 0.0183506254
+    },
+    {
+        "year": 2000,
+        "code": "SWE",
+        "medal_count": 58,
+        "country": "Sweden",
+        "hdi": 0.912,
+        "ratio": 63.5964912281,
+        "ratio_norm": 0.1726088909
+    },
+    {
+        "year": 2000,
+        "code": "THA",
+        "medal_count": 3,
+        "country": "Thailand",
+        "hdi": 0.657,
+        "ratio": 4.5662100457,
+        "ratio_norm": 0.0095507543
+    },
+    {
+        "year": 2000,
+        "code": "TTO",
+        "medal_count": 2,
+        "country": "Trinidad and Tobago",
+        "hdi": 0.714,
+        "ratio": 2.8011204482,
+        "ratio_norm": 0.0046750835
+    },
+    {
+        "year": 2000,
+        "code": "TUR",
+        "medal_count": 5,
+        "country": "Turkey",
+        "hdi": 0.669,
+        "ratio": 7.4738415546,
+        "ratio_norm": 0.0175824453
+    },
+    {
+        "year": 2000,
+        "code": "UKR",
+        "medal_count": 35,
+        "country": "Ukraine",
+        "hdi": 0.716,
+        "ratio": 48.8826815642,
+        "ratio_norm": 0.1319652358
+    },
+    {
+        "year": 2000,
+        "code": "URU",
+        "medal_count": 1,
+        "country": "Uruguay",
+        "hdi": 0.764,
+        "ratio": 1.3089005236,
+        "ratio_norm": 0.000553155
+    },
+    {
+        "year": 2000,
+        "code": "USA",
+        "medal_count": 325,
+        "country": "United States",
+        "hdi": 0.895,
+        "ratio": 363.1284916201,
+        "ratio_norm": 1.0
+    },
+    {
+        "year": 2000,
+        "code": "UZB",
+        "medal_count": 4,
+        "country": "Uzbekistan",
+        "hdi": 0.603,
+        "ratio": 6.6334991708,
+        "ratio_norm": 0.0152611847
+    },
+    {
+        "year": 2000,
+        "code": "VIE",
+        "medal_count": 1,
+        "country": "Vietnam",
+        "hdi": 0.604,
+        "ratio": 1.6556291391,
+        "ratio_norm": 0.0015109163
+    },
+    {
+        "year": 2004,
+        "code": "ARG",
+        "medal_count": 49,
+        "country": "Argentina",
+        "hdi": 0.808,
+        "ratio": 60.6435643564,
+        "ratio_norm": 0.1713086427
+    },
+    {
+        "year": 2004,
+        "code": "AUS",
+        "medal_count": 159,
+        "country": "Australia",
+        "hdi": 0.91,
+        "ratio": 174.7252747253,
+        "ratio_norm": 0.5002267004
+    },
+    {
+        "year": 2004,
+        "code": "AUT",
+        "medal_count": 38,
+        "country": "Austria",
+        "hdi": 0.895,
+        "ratio": 42.4581005587,
+        "ratio_norm": 0.1188766849
+    },
+    {
+        "year": 2004,
+        "code": "AZE",
+        "medal_count": 5,
+        "country": "Azerbaijan",
+        "hdi": 0.682,
+        "ratio": 7.3313782991,
+        "ratio_norm": 0.0176000365
+    },
+    {
+        "year": 2004,
+        "code": "BAH",
+        "medal_count": 2,
+        "country": "Bahamas",
+        "hdi": 0.795,
+        "ratio": 2.5157232704,
+        "ratio_norm": 0.0037156383
+    },
+    {
+        "year": 2004,
+        "code": "BEL",
+        "medal_count": 3,
+        "country": "Belgium",
+        "hdi": 0.909,
+        "ratio": 3.300330033,
+        "ratio_norm": 0.0059778005
+    },
+    {
+        "year": 2004,
+        "code": "BLR",
+        "medal_count": 16,
+        "country": "Belarus",
+        "hdi": 0.758,
+        "ratio": 21.1081794195,
+        "ratio_norm": 0.0573210282
+    },
+    {
+        "year": 2004,
+        "code": "BRA",
+        "medal_count": 40,
+        "country": "Brazil",
+        "hdi": 0.712,
+        "ratio": 56.1797752809,
+        "ratio_norm": 0.1584387372
+    },
+    {
+        "year": 2004,
+        "code": "BUL",
+        "medal_count": 18,
+        "country": "Bulgaria",
+        "hdi": 0.769,
+        "ratio": 23.4070221066,
+        "ratio_norm": 0.0639490045
+    },
+    {
+        "year": 2004,
+        "code": "CAN",
+        "medal_count": 86,
+        "country": "Canada",
+        "hdi": 0.906,
+        "ratio": 94.9227373068,
+        "ratio_norm": 0.2701416542
+    },
+    {
+        "year": 2004,
+        "code": "CHI",
+        "medal_count": 4,
+        "country": "Chile",
+        "hdi": 0.797,
+        "ratio": 5.0188205772,
+        "ratio_norm": 0.0109325173
+    },
+    {
+        "year": 2004,
+        "code": "CHN",
+        "medal_count": 107,
+        "country": "China",
+        "hdi": 0.642,
+        "ratio": 166.6666666667,
+        "ratio_norm": 0.4769922862
+    },
+    {
+        "year": 2004,
+        "code": "CMR",
+        "medal_count": 1,
+        "country": "Cameroon",
+        "hdi": 0.47,
+        "ratio": 2.1276595745,
+        "ratio_norm": 0.002596781
+    },
+    {
+        "year": 2004,
+        "code": "COL",
+        "medal_count": 2,
+        "country": "Colombia",
+        "hdi": 0.699,
+        "ratio": 2.861230329,
+        "ratio_norm": 0.0047117972
+    },
+    {
+        "year": 2004,
+        "code": "CUB",
+        "medal_count": 62,
+        "country": "Cuba",
+        "hdi": 0.734,
+        "ratio": 84.4686648501,
+        "ratio_norm": 0.2400006859
+    },
+    {
+        "year": 2004,
+        "code": "CZE",
+        "medal_count": 40,
+        "country": "Czechia",
+        "hdi": 0.848,
+        "ratio": 47.1698113208,
+        "ratio_norm": 0.1324613931
+    },
+    {
+        "year": 2004,
+        "code": "DEN",
+        "medal_count": 29,
+        "country": "Denmark",
+        "hdi": 0.912,
+        "ratio": 31.798245614,
+        "ratio_norm": 0.0881424088
+    },
+    {
+        "year": 2004,
+        "code": "DOM",
+        "medal_count": 1,
+        "country": "Dominican Republic",
+        "hdi": 0.673,
+        "ratio": 1.485884101,
+        "ratio_norm": 0.000746427
+    },
+    {
+        "year": 2004,
+        "code": "EGY",
+        "medal_count": 5,
+        "country": "Egypt",
+        "hdi": 0.645,
+        "ratio": 7.7519379845,
+        "ratio_norm": 0.0188125856
+    },
+    {
+        "year": 2004,
+        "code": "ERI",
+        "medal_count": 1,
+        "country": null,
+        "hdi": null,
+        "ratio": null,
+        "ratio_norm": null
+    },
+    {
+        "year": 2004,
+        "code": "ESP",
+        "medal_count": 30,
+        "country": "Spain",
+        "hdi": 0.852,
+        "ratio": 35.2112676056,
+        "ratio_norm": 0.0979827641
+    },
+    {
+        "year": 2004,
+        "code": "EST",
+        "medal_count": 6,
+        "country": "Estonia",
+        "hdi": 0.834,
+        "ratio": 7.1942446043,
+        "ratio_norm": 0.0172046555
+    },
+    {
+        "year": 2004,
+        "code": "ETH",
+        "medal_count": 7,
+        "country": "Ethiopia",
+        "hdi": 0.331,
+        "ratio": 21.1480362538,
+        "ratio_norm": 0.0574359426
+    },
+    {
+        "year": 2004,
+        "code": "FIN",
+        "medal_count": 43,
+        "country": "Finland",
+        "hdi": 0.911,
+        "ratio": 47.2008781559,
+        "ratio_norm": 0.1325509644
+    },
+    {
+        "year": 2004,
+        "code": "FRA",
+        "medal_count": 68,
+        "country": "France",
+        "hdi": 0.869,
+        "ratio": 78.250863061,
+        "ratio_norm": 0.2220736468
+    },
+    {
+        "year": 2004,
+        "code": "GBR",
+        "medal_count": 58,
+        "country": "United Kingdom",
+        "hdi": 0.897,
+        "ratio": 64.6599777035,
+        "ratio_norm": 0.1828886837
+    },
+    {
+        "year": 2004,
+        "code": "GEO",
+        "medal_count": 4,
+        "country": "Georgia",
+        "hdi": 0.737,
+        "ratio": 5.4274084125,
+        "ratio_norm": 0.0121105494
+    },
+    {
+        "year": 2004,
+        "code": "GER",
+        "medal_count": 203,
+        "country": "Germany",
+        "hdi": 0.923,
+        "ratio": 219.9349945829,
+        "ratio_norm": 0.6305744415
+    },
+    {
+        "year": 2004,
+        "code": "GRE",
+        "medal_count": 31,
+        "country": "Greece",
+        "hdi": 0.851,
+        "ratio": 36.4277320799,
+        "ratio_norm": 0.1014900496
+    },
+    {
+        "year": 2004,
+        "code": "HKG",
+        "medal_count": 2,
+        "country": "Hong Kong",
+        "hdi": 0.866,
+        "ratio": 2.3094688222,
+        "ratio_norm": 0.0031209697
+    },
+    {
+        "year": 2004,
+        "code": "HRV",
+        "medal_count": 24,
+        "country": "Croatia",
+        "hdi": 0.807,
+        "ratio": 29.7397769517,
+        "ratio_norm": 0.0822074739
+    },
+    {
+        "year": 2004,
+        "code": "HUN",
+        "medal_count": 40,
+        "country": "Hungary",
+        "hdi": 0.811,
+        "ratio": 49.3218249075,
+        "ratio_norm": 0.1386660347
+    },
+    {
+        "year": 2004,
+        "code": "INA",
+        "medal_count": 5,
+        "country": "Indonesia",
+        "hdi": 0.624,
+        "ratio": 8.0128205128,
+        "ratio_norm": 0.0195647568
+    },
+    {
+        "year": 2004,
+        "code": "IND",
+        "medal_count": 1,
+        "country": "India",
+        "hdi": 0.538,
+        "ratio": 1.8587360595,
+        "ratio_norm": 0.0018214262
+    },
+    {
+        "year": 2004,
+        "code": "IRI",
+        "medal_count": 6,
+        "country": "Iran",
+        "hdi": 0.741,
+        "ratio": 8.0971659919,
+        "ratio_norm": 0.01980794
+    },
+    {
+        "year": 2004,
+        "code": "ISR",
+        "medal_count": 2,
+        "country": "Israel",
+        "hdi": 0.85,
+        "ratio": 2.3529411765,
+        "ratio_norm": 0.0032463083
+    },
+    {
+        "year": 2004,
+        "code": "ITA",
+        "medal_count": 129,
+        "country": "Italy",
+        "hdi": 0.874,
+        "ratio": 147.5972540046,
+        "ratio_norm": 0.4220117451
+    },
+    {
+        "year": 2004,
+        "code": "JAM",
+        "medal_count": 13,
+        "country": "Jamaica",
+        "hdi": 0.684,
+        "ratio": 19.0058479532,
+        "ratio_norm": 0.0512596291
+    },
+    {
+        "year": 2004,
+        "code": "JPN",
+        "medal_count": 94,
+        "country": "Japan",
+        "hdi": 0.899,
+        "ratio": 104.5606229143,
+        "ratio_norm": 0.2979294091
+    },
+    {
+        "year": 2004,
+        "code": "KAZ",
+        "medal_count": 8,
+        "country": "Kazakhstan",
+        "hdi": 0.743,
+        "ratio": 10.7671601615,
+        "ratio_norm": 0.0275060127
+    },
+    {
+        "year": 2004,
+        "code": "KEN",
+        "medal_count": 7,
+        "country": "Kenya",
+        "hdi": 0.526,
+        "ratio": 13.3079847909,
+        "ratio_norm": 0.0348316663
+    },
+    {
+        "year": 2004,
+        "code": "KOR",
+        "medal_count": 71,
+        "country": "South Korea",
+        "hdi": 0.859,
+        "ratio": 82.6542491269,
+        "ratio_norm": 0.2347693996
+    },
+    {
+        "year": 2004,
+        "code": "LAT",
+        "medal_count": 5,
+        "country": "Latvia",
+        "hdi": 0.809,
+        "ratio": 6.1804697157,
+        "ratio_norm": 0.0142817604
+    },
+    {
+        "year": 2004,
+        "code": "LTU",
+        "medal_count": 3,
+        "country": "Lithuania",
+        "hdi": 0.821,
+        "ratio": 3.6540803898,
+        "ratio_norm": 0.0069977263
+    },
+    {
+        "year": 2004,
+        "code": "MAR",
+        "medal_count": 3,
+        "country": "Morocco",
+        "hdi": 0.567,
+        "ratio": 5.291005291,
+        "ratio_norm": 0.0117172748
+    },
+    {
+        "year": 2004,
+        "code": "MEX",
+        "medal_count": 4,
+        "country": "Mexico",
+        "hdi": 0.732,
+        "ratio": 5.4644808743,
+        "ratio_norm": 0.012217436
+    },
+    {
+        "year": 2004,
+        "code": "MGL",
+        "medal_count": 1,
+        "country": "Mongolia",
+        "hdi": 0.658,
+        "ratio": 1.5197568389,
+        "ratio_norm": 0.0008440882
+    },
+    {
+        "year": 2004,
+        "code": "NED",
+        "medal_count": 90,
+        "country": "Netherlands",
+        "hdi": 0.904,
+        "ratio": 99.5575221239,
+        "ratio_norm": 0.2835045711
+    },
+    {
+        "year": 2004,
+        "code": "NGR",
+        "medal_count": 8,
+        "country": "Nigeria",
+        "hdi": 0.477,
+        "ratio": 16.7714884696,
+        "ratio_norm": 0.0448175694
+    },
+    {
+        "year": 2004,
+        "code": "NOR",
+        "medal_count": 30,
+        "country": "Norway",
+        "hdi": 0.937,
+        "ratio": 32.0170757737,
+        "ratio_norm": 0.0887733354
+    },
+    {
+        "year": 2004,
+        "code": "NZL",
+        "medal_count": 6,
+        "country": "New Zealand",
+        "hdi": 0.912,
+        "ratio": 6.5789473684,
+        "ratio_norm": 0.0154306431
+    },
+    {
+        "year": 2004,
+        "code": "PAR",
+        "medal_count": 17,
+        "country": "Paraguay",
+        "hdi": 0.681,
+        "ratio": 24.9632892805,
+        "ratio_norm": 0.0684360022
+    },
+    {
+        "year": 2004,
+        "code": "POL",
+        "medal_count": 14,
+        "country": "Poland",
+        "hdi": 0.82,
+        "ratio": 17.0731707317,
+        "ratio_norm": 0.0456873736
+    },
+    {
+        "year": 2004,
+        "code": "POR",
+        "medal_count": 3,
+        "country": "Portugal",
+        "hdi": 0.809,
+        "ratio": 3.7082818294,
+        "ratio_norm": 0.0071539988
+    },
+    {
+        "year": 2004,
+        "code": "ROU",
+        "medal_count": 39,
+        "country": "Romania",
+        "hdi": 0.757,
+        "ratio": 51.5191545575,
+        "ratio_norm": 0.1450013307
+    },
+    {
+        "year": 2004,
+        "code": "RSA",
+        "medal_count": 10,
+        "country": "South Africa",
+        "hdi": 0.613,
+        "ratio": 16.3132137031,
+        "ratio_norm": 0.043496281
+    },
+    {
+        "year": 2004,
+        "code": "RUS",
+        "medal_count": 230,
+        "country": "Russia",
+        "hdi": 0.777,
+        "ratio": 296.0102960103,
+        "ratio_norm": 0.8499131971
+    },
+    {
+        "year": 2004,
+        "code": "SCG",
+        "medal_count": 13,
+        "country": "Serbia",
+        "hdi": 0.732,
+        "ratio": 17.7595628415,
+        "ratio_norm": 0.0476663653
+    },
+    {
+        "year": 2004,
+        "code": "SLO",
+        "medal_count": 5,
+        "country": "Slovenia",
+        "hdi": 0.87,
+        "ratio": 5.7471264368,
+        "ratio_norm": 0.0130323539
+    },
+    {
+        "year": 2004,
+        "code": "SUI",
+        "medal_count": 28,
+        "country": "Switzerland",
+        "hdi": 0.906,
+        "ratio": 30.9050772627,
+        "ratio_norm": 0.085567244
+    },
+    {
+        "year": 2004,
+        "code": "SVK",
+        "medal_count": 11,
+        "country": "Slovakia",
+        "hdi": 0.806,
+        "ratio": 13.6476426799,
+        "ratio_norm": 0.035810961
+    },
+    {
+        "year": 2004,
+        "code": "SWE",
+        "medal_count": 76,
+        "country": "Sweden",
+        "hdi": 0.908,
+        "ratio": 83.7004405286,
+        "ratio_norm": 0.2377857573
+    },
+    {
+        "year": 2004,
+        "code": "SYR",
+        "medal_count": 1,
+        "country": "Syria",
+        "hdi": 0.635,
+        "ratio": 1.5748031496,
+        "ratio_norm": 0.0010027966
+    },
+    {
+        "year": 2004,
+        "code": "THA",
+        "medal_count": 8,
+        "country": "Thailand",
+        "hdi": 0.699,
+        "ratio": 11.4449213162,
+        "ratio_norm": 0.0294601198
+    },
+    {
+        "year": 2004,
+        "code": "TTO",
+        "medal_count": 1,
+        "country": "Trinidad and Tobago",
+        "hdi": 0.75,
+        "ratio": 1.3333333333,
+        "ratio_norm": 0.0003065958
+    },
+    {
+        "year": 2004,
+        "code": "TUR",
+        "medal_count": 10,
+        "country": "Turkey",
+        "hdi": 0.696,
+        "ratio": 14.367816092,
+        "ratio_norm": 0.0378873503
+    },
+    {
+        "year": 2004,
+        "code": "UAE",
+        "medal_count": 1,
+        "country": "United Arab Emirates",
+        "hdi": 0.815,
+        "ratio": 1.226993865,
+        "ratio_norm": 0.0
+    },
+    {
+        "year": 2004,
+        "code": "UKR",
+        "medal_count": 50,
+        "country": "Ukraine",
+        "hdi": 0.751,
+        "ratio": 66.5778961385,
+        "ratio_norm": 0.1884183869
+    },
+    {
+        "year": 2004,
+        "code": "USA",
+        "medal_count": 315,
+        "country": "United States",
+        "hdi": 0.905,
+        "ratio": 348.0662983425,
+        "ratio_norm": 1.0
+    },
+    {
+        "year": 2004,
+        "code": "UZB",
+        "medal_count": 5,
+        "country": "Uzbekistan",
+        "hdi": 0.632,
+        "ratio": 7.9113924051,
+        "ratio_norm": 0.0192723214
+    },
+    {
+        "year": 2004,
+        "code": "VEN",
+        "medal_count": 2,
+        "country": "Venezuela",
+        "hdi": 0.718,
+        "ratio": 2.7855153203,
+        "ratio_norm": 0.0044934972
+    },
+    {
+        "year": 2004,
+        "code": "ZIM",
+        "medal_count": 3,
+        "country": "Zimbabwe",
+        "hdi": 0.453,
+        "ratio": 6.6225165563,
+        "ratio_norm": 0.0155562608
+    },
+    {
+        "year": 2008,
+        "code": "AFG",
+        "medal_count": 1,
+        "country": "Afghanistan",
+        "hdi": 0.446,
+        "ratio": 2.2421524664,
+        "ratio_norm": 0.0024859876
+    },
+    {
+        "year": 2008,
+        "code": "ALG",
+        "medal_count": 2,
+        "country": "Algeria",
+        "hdi": 0.711,
+        "ratio": 2.8129395218,
+        "ratio_norm": 0.0037311164
+    },
+    {
+        "year": 2008,
+        "code": "ARG",
+        "medal_count": 55,
+        "country": "Argentina",
+        "hdi": 0.833,
+        "ratio": 66.0264105642,
+        "ratio_norm": 0.1416265264
+    },
+    {
+        "year": 2008,
+        "code": "ARM",
+        "medal_count": 6,
+        "country": "Armenia",
+        "hdi": 0.743,
+        "ratio": 8.0753701211,
+        "ratio_norm": 0.0152107111
+    },
+    {
+        "year": 2008,
+        "code": "AUS",
+        "medal_count": 169,
+        "country": "Australia",
+        "hdi": 0.924,
+        "ratio": 182.9004329004,
+        "ratio_norm": 0.3965783738
+    },
+    {
+        "year": 2008,
+        "code": "AUT",
+        "medal_count": 30,
+        "country": "Austria",
+        "hdi": 0.907,
+        "ratio": 33.0760749724,
+        "ratio_norm": 0.0697478594
+    },
+    {
+        "year": 2008,
+        "code": "AZE",
+        "medal_count": 7,
+        "country": "Azerbaijan",
+        "hdi": 0.731,
+        "ratio": 9.5759233926,
+        "ratio_norm": 0.0184840546
+    },
+    {
+        "year": 2008,
+        "code": "BAH",
+        "medal_count": 9,
+        "country": "Bahamas",
+        "hdi": 0.801,
+        "ratio": 11.2359550562,
+        "ratio_norm": 0.0221052882
+    },
+    {
+        "year": 2008,
+        "code": "BEL",
+        "medal_count": 8,
+        "country": "Belgium",
+        "hdi": 0.917,
+        "ratio": 8.7241003272,
+        "ratio_norm": 0.016625867
+    },
+    {
+        "year": 2008,
+        "code": "BIH",
+        "medal_count": 1,
+        "country": "Bosnia and Herzegovina",
+        "hdi": 0.719,
+        "ratio": 1.3908205841,
+        "ratio_norm": 0.0006288714
+    },
+    {
+        "year": 2008,
+        "code": "BLR",
+        "medal_count": 30,
+        "country": "Belarus",
+        "hdi": 0.796,
+        "ratio": 37.6884422111,
+        "ratio_norm": 0.0798093899
+    },
+    {
+        "year": 2008,
+        "code": "BRA",
+        "medal_count": 86,
+        "country": "Brazil",
+        "hdi": 0.739,
+        "ratio": 116.3734776725,
+        "ratio_norm": 0.2514548485
+    },
+    {
+        "year": 2008,
+        "code": "BUL",
+        "medal_count": 7,
+        "country": "Bulgaria",
+        "hdi": 0.791,
+        "ratio": 8.8495575221,
+        "ratio_norm": 0.0168995424
+    },
+    {
+        "year": 2008,
+        "code": "CAN",
+        "medal_count": 135,
+        "country": "Canada",
+        "hdi": 0.916,
+        "ratio": 147.3799126638,
+        "ratio_norm": 0.3190930432
+    },
+    {
+        "year": 2008,
+        "code": "CHI",
+        "medal_count": 1,
+        "country": "Chile",
+        "hdi": 0.82,
+        "ratio": 1.2195121951,
+        "ratio_norm": 0.0002551751
+    },
+    {
+        "year": 2008,
+        "code": "CHN",
+        "medal_count": 227,
+        "country": "China",
+        "hdi": 0.689,
+        "ratio": 329.4629898403,
+        "ratio_norm": 0.7162935158
+    },
+    {
+        "year": 2008,
+        "code": "CMR",
+        "medal_count": 1,
+        "country": "Cameroon",
+        "hdi": 0.501,
+        "ratio": 1.996007984,
+        "ratio_norm": 0.001949042
+    },
+    {
+        "year": 2008,
+        "code": "COL",
+        "medal_count": 5,
+        "country": "Colombia",
+        "hdi": 0.731,
+        "ratio": 6.8399452804,
+        "ratio_norm": 0.0125157251
+    },
+    {
+        "year": 2008,
+        "code": "CUB",
+        "medal_count": 58,
+        "country": "Cuba",
+        "hdi": 0.788,
+        "ratio": 73.6040609137,
+        "ratio_norm": 0.1581565979
+    },
+    {
+        "year": 2008,
+        "code": "CZE",
+        "medal_count": 19,
+        "country": "Czechia",
+        "hdi": 0.873,
+        "ratio": 21.7640320733,
+        "ratio_norm": 0.0450714926
+    },
+    {
+        "year": 2008,
+        "code": "DEN",
+        "medal_count": 20,
+        "country": "Denmark",
+        "hdi": 0.922,
+        "ratio": 21.6919739696,
+        "ratio_norm": 0.0449143033
+    },
+    {
+        "year": 2008,
+        "code": "DOM",
+        "medal_count": 4,
+        "country": "Dominican Republic",
+        "hdi": 0.704,
+        "ratio": 5.6818181818,
+        "ratio_norm": 0.0099893584
+    },
+    {
+        "year": 2008,
+        "code": "ECU",
+        "medal_count": 1,
+        "country": "Ecuador",
+        "hdi": 0.729,
+        "ratio": 1.3717421125,
+        "ratio_norm": 0.0005872532
+    },
+    {
+        "year": 2008,
+        "code": "EGY",
+        "medal_count": 4,
+        "country": "Egypt",
+        "hdi": 0.665,
+        "ratio": 6.015037594,
+        "ratio_norm": 0.0107162513
+    },
+    {
+        "year": 2008,
+        "code": "ERI",
+        "medal_count": 1,
+        "country": "Eritrea",
+        "hdi": 0.457,
+        "ratio": 2.1881838074,
+        "ratio_norm": 0.002368259
+    },
+    {
+        "year": 2008,
+        "code": "ESP",
+        "medal_count": 77,
+        "country": "Spain",
+        "hdi": 0.865,
+        "ratio": 89.0173410405,
+        "ratio_norm": 0.1917795037
+    },
+    {
+        "year": 2008,
+        "code": "EST",
+        "medal_count": 4,
+        "country": "Estonia",
+        "hdi": 0.864,
+        "ratio": 4.6296296296,
+        "ratio_norm": 0.0076940886
+    },
+    {
+        "year": 2008,
+        "code": "ETH",
+        "medal_count": 8,
+        "country": "Ethiopia",
+        "hdi": 0.398,
+        "ratio": 20.1005025126,
+        "ratio_norm": 0.0414426286
+    },
+    {
+        "year": 2008,
+        "code": "FIN",
+        "medal_count": 53,
+        "country": "Finland",
+        "hdi": 0.921,
+        "ratio": 57.546145494,
+        "ratio_norm": 0.123127469
+    },
+    {
+        "year": 2008,
+        "code": "FRA",
+        "medal_count": 106,
+        "country": "France",
+        "hdi": 0.884,
+        "ratio": 119.9095022624,
+        "ratio_norm": 0.2591684189
+    },
+    {
+        "year": 2008,
+        "code": "GBR",
+        "medal_count": 93,
+        "country": "United Kingdom",
+        "hdi": 0.91,
+        "ratio": 102.1978021978,
+        "ratio_norm": 0.2205316837
+    },
+    {
+        "year": 2008,
+        "code": "GEO",
+        "medal_count": 7,
+        "country": "Georgia",
+        "hdi": 0.757,
+        "ratio": 9.2470277411,
+        "ratio_norm": 0.0177665936
+    },
+    {
+        "year": 2008,
+        "code": "GER",
+        "medal_count": 158,
+        "country": "Germany",
+        "hdi": 0.933,
+        "ratio": 169.3461950697,
+        "ratio_norm": 0.3670108283
+    },
+    {
+        "year": 2008,
+        "code": "GRE",
+        "medal_count": 6,
+        "country": "Greece",
+        "hdi": 0.871,
+        "ratio": 6.8886337543,
+        "ratio_norm": 0.0126219354
+    },
+    {
+        "year": 2008,
+        "code": "HKG",
+        "medal_count": 1,
+        "country": "Hong Kong",
+        "hdi": 0.907,
+        "ratio": 1.1025358324,
+        "ratio_norm": 0.0
+    },
+    {
+        "year": 2008,
+        "code": "HRV",
+        "medal_count": 10,
+        "country": "Croatia",
+        "hdi": 0.827,
+        "ratio": 12.0918984281,
+        "ratio_norm": 0.023972464
+    },
+    {
+        "year": 2008,
+        "code": "HUN",
+        "medal_count": 37,
+        "country": "Hungary",
+        "hdi": 0.833,
+        "ratio": 44.4177671068,
+        "ratio_norm": 0.0944889036
+    },
+    {
+        "year": 2008,
+        "code": "INA",
+        "medal_count": 9,
+        "country": "Indonesia",
+        "hdi": 0.653,
+        "ratio": 13.7825421133,
+        "ratio_norm": 0.0276604755
+    },
+    {
+        "year": 2008,
+        "code": "IND",
+        "medal_count": 5,
+        "country": "India",
+        "hdi": 0.574,
+        "ratio": 8.7108013937,
+        "ratio_norm": 0.0165968564
+    },
+    {
+        "year": 2008,
+        "code": "IRI",
+        "medal_count": 2,
+        "country": "Iran",
+        "hdi": 0.765,
+        "ratio": 2.614379085,
+        "ratio_norm": 0.0032979718
+    },
+    {
+        "year": 2008,
+        "code": "IRL",
+        "medal_count": 3,
+        "country": "Ireland",
+        "hdi": 0.907,
+        "ratio": 3.3076074972,
+        "ratio_norm": 0.0048101972
+    },
+    {
+        "year": 2008,
+        "code": "ISL",
+        "medal_count": 14,
+        "country": "Iceland",
+        "hdi": 0.935,
+        "ratio": 14.9732620321,
+        "ratio_norm": 0.030257941
+    },
+    {
+        "year": 2008,
+        "code": "ISR",
+        "medal_count": 4,
+        "country": "Israel",
+        "hdi": 0.878,
+        "ratio": 4.555808656,
+        "ratio_norm": 0.0075330537
+    },
+    {
+        "year": 2008,
+        "code": "ITA",
+        "medal_count": 57,
+        "country": "Italy",
+        "hdi": 0.885,
+        "ratio": 64.406779661,
+        "ratio_norm": 0.1380934239
+    },
+    {
+        "year": 2008,
+        "code": "JAM",
+        "medal_count": 15,
+        "country": "Jamaica",
+        "hdi": 0.711,
+        "ratio": 21.0970464135,
+        "ratio_norm": 0.0436165138
+    },
+    {
+        "year": 2008,
+        "code": "JPN",
+        "medal_count": 64,
+        "country": "Japan",
+        "hdi": 0.905,
+        "ratio": 70.7182320442,
+        "ratio_norm": 0.1518613803
+    },
+    {
+        "year": 2008,
+        "code": "KAZ",
+        "medal_count": 13,
+        "country": "Kazakhstan",
+        "hdi": 0.771,
+        "ratio": 16.8612191958,
+        "ratio_norm": 0.0343763769
+    },
+    {
+        "year": 2008,
+        "code": "KEN",
+        "medal_count": 17,
+        "country": "Kenya",
+        "hdi": 0.553,
+        "ratio": 30.7414104882,
+        "ratio_norm": 0.0646549652
+    },
+    {
+        "year": 2008,
+        "code": "KGZ",
+        "medal_count": 3,
+        "country": "Kyrgyzstan",
+        "hdi": 0.666,
+        "ratio": 4.5045045045,
+        "ratio_norm": 0.0074211376
+    },
+    {
+        "year": 2008,
+        "code": "KOR",
+        "medal_count": 102,
+        "country": "South Korea",
+        "hdi": 0.878,
+        "ratio": 116.1731207289,
+        "ratio_norm": 0.2510177849
+    },
+    {
+        "year": 2008,
+        "code": "LAT",
+        "medal_count": 6,
+        "country": "Latvia",
+        "hdi": 0.837,
+        "ratio": 7.1684587814,
+        "ratio_norm": 0.0132323525
+    },
+    {
+        "year": 2008,
+        "code": "LTU",
+        "medal_count": 7,
+        "country": "Lithuania",
+        "hdi": 0.849,
+        "ratio": 8.2449941107,
+        "ratio_norm": 0.015580733
+    },
+    {
+        "year": 2008,
+        "code": "MAR",
+        "medal_count": 3,
+        "country": "Morocco",
+        "hdi": 0.593,
+        "ratio": 5.0590219224,
+        "ratio_norm": 0.0086307754
+    },
+    {
+        "year": 2008,
+        "code": "MAS",
+        "medal_count": 3,
+        "country": "Malaysia",
+        "hdi": 0.765,
+        "ratio": 3.9215686275,
+        "ratio_norm": 0.006149507
+    },
+    {
+        "year": 2008,
+        "code": "MDA",
+        "medal_count": 1,
+        "country": "Moldova",
+        "hdi": 0.728,
+        "ratio": 1.3736263736,
+        "ratio_norm": 0.0005913635
+    },
+    {
+        "year": 2008,
+        "code": "MEX",
+        "medal_count": 6,
+        "country": "Mexico",
+        "hdi": 0.75,
+        "ratio": 8.0,
+        "ratio_norm": 0.0150462968
+    },
+    {
+        "year": 2008,
+        "code": "MGL",
+        "medal_count": 4,
+        "country": "Mongolia",
+        "hdi": 0.707,
+        "ratio": 5.657708628,
+        "ratio_norm": 0.0099367652
+    },
+    {
+        "year": 2008,
+        "code": "MRI",
+        "medal_count": 1,
+        "country": "Mauritius",
+        "hdi": 0.742,
+        "ratio": 1.3477088949,
+        "ratio_norm": 0.0005348265
+    },
+    {
+        "year": 2008,
+        "code": "NED",
+        "medal_count": 74,
+        "country": "Netherlands",
+        "hdi": 0.92,
+        "ratio": 80.4347826087,
+        "ratio_norm": 0.1730573011
+    },
+    {
+        "year": 2008,
+        "code": "NGR",
+        "medal_count": 26,
+        "country": "Nigeria",
+        "hdi": 0.497,
+        "ratio": 52.3138832998,
+        "ratio_norm": 0.1117136844
+    },
+    {
+        "year": 2008,
+        "code": "NOR",
+        "medal_count": 62,
+        "country": "Norway",
+        "hdi": 0.943,
+        "ratio": 65.7476139979,
+        "ratio_norm": 0.1410183527
+    },
+    {
+        "year": 2008,
+        "code": "NZL",
+        "medal_count": 17,
+        "country": "New Zealand",
+        "hdi": 0.92,
+        "ratio": 18.4782608696,
+        "ratio_norm": 0.0379038311
+    },
+    {
+        "year": 2008,
+        "code": "PAK",
+        "medal_count": 1,
+        "country": "Pakistan",
+        "hdi": 0.496,
+        "ratio": 2.0161290323,
+        "ratio_norm": 0.0019929345
+    },
+    {
+        "year": 2008,
+        "code": "PAN",
+        "medal_count": 1,
+        "country": "Panama",
+        "hdi": 0.767,
+        "ratio": 1.3037809648,
+        "ratio_norm": 0.000439001
+    },
+    {
+        "year": 2008,
+        "code": "POL",
+        "medal_count": 27,
+        "country": "Poland",
+        "hdi": 0.841,
+        "ratio": 32.1046373365,
+        "ratio_norm": 0.0676287416
+    },
+    {
+        "year": 2008,
+        "code": "POR",
+        "medal_count": 3,
+        "country": "Portugal",
+        "hdi": 0.826,
+        "ratio": 3.6319612591,
+        "ratio_norm": 0.0055177504
+    },
+    {
+        "year": 2008,
+        "code": "QAT",
+        "medal_count": 1,
+        "country": "Qatar",
+        "hdi": 0.839,
+        "ratio": 1.1918951132,
+        "ratio_norm": 0.0001949305
+    },
+    {
+        "year": 2008,
+        "code": "ROU",
+        "medal_count": 29,
+        "country": "Romania",
+        "hdi": 0.815,
+        "ratio": 35.5828220859,
+        "ratio_norm": 0.0752161387
+    },
+    {
+        "year": 2008,
+        "code": "RSA",
+        "medal_count": 8,
+        "country": "South Africa",
+        "hdi": 0.643,
+        "ratio": 12.4416796267,
+        "ratio_norm": 0.0247354853
+    },
+    {
+        "year": 2008,
+        "code": "RUS",
+        "medal_count": 163,
+        "country": "Russia",
+        "hdi": 0.807,
+        "ratio": 201.9826517968,
+        "ratio_norm": 0.4382047922
+    },
+    {
+        "year": 2008,
+        "code": "SAM",
+        "medal_count": 1,
+        "country": "Samoa",
+        "hdi": 0.702,
+        "ratio": 1.4245014245,
+        "ratio_norm": 0.0007023436
+    },
+    {
+        "year": 2008,
+        "code": "SGP",
+        "medal_count": 4,
+        "country": "Singapore",
+        "hdi": 0.924,
+        "ratio": 4.329004329,
+        "ratio_norm": 0.0070382972
+    },
+    {
+        "year": 2008,
+        "code": "SLO",
+        "medal_count": 8,
+        "country": "Slovenia",
+        "hdi": 0.894,
+        "ratio": 8.9485458613,
+        "ratio_norm": 0.0171154779
+    },
+    {
+        "year": 2008,
+        "code": "SRB",
+        "medal_count": 17,
+        "country": "Serbia",
+        "hdi": 0.773,
+        "ratio": 21.9922380336,
+        "ratio_norm": 0.0455693067
+    },
+    {
+        "year": 2008,
+        "code": "SUD",
+        "medal_count": 1,
+        "country": "Sudan",
+        "hdi": 0.456,
+        "ratio": 2.1929824561,
+        "ratio_norm": 0.0023787269
+    },
+    {
+        "year": 2008,
+        "code": "SUI",
+        "medal_count": 25,
+        "country": "Switzerland",
+        "hdi": 0.934,
+        "ratio": 26.7665952891,
+        "ratio_norm": 0.0559842062
+    },
+    {
+        "year": 2008,
+        "code": "SVK",
+        "medal_count": 13,
+        "country": "Slovakia",
+        "hdi": 0.842,
+        "ratio": 15.4394299287,
+        "ratio_norm": 0.031274851
+    },
+    {
+        "year": 2008,
+        "code": "SWE",
+        "medal_count": 28,
+        "country": "Sweden",
+        "hdi": 0.913,
+        "ratio": 30.6681270537,
+        "ratio_norm": 0.0644951029
+    },
+    {
+        "year": 2008,
+        "code": "THA",
+        "medal_count": 10,
+        "country": "Thailand",
+        "hdi": 0.723,
+        "ratio": 13.8312586445,
+        "ratio_norm": 0.0277667469
+    },
+    {
+        "year": 2008,
+        "code": "TJK",
+        "medal_count": 2,
+        "country": "Tajikistan",
+        "hdi": 0.634,
+        "ratio": 3.1545741325,
+        "ratio_norm": 0.0044763665
+    },
+    {
+        "year": 2008,
+        "code": "TKM",
+        "medal_count": 1,
+        "country": "Turkmenistan",
+        "hdi": 0.683,
+        "ratio": 1.4641288433,
+        "ratio_norm": 0.0007887878
+    },
+    {
+        "year": 2008,
+        "code": "TOG",
+        "medal_count": 1,
+        "country": "Togo",
+        "hdi": 0.465,
+        "ratio": 2.1505376344,
+        "ratio_norm": 0.0022861367
+    },
+    {
+        "year": 2008,
+        "code": "TTO",
+        "medal_count": 6,
+        "country": "Trinidad and Tobago",
+        "hdi": 0.782,
+        "ratio": 7.6726342711,
+        "ratio_norm": 0.0143321732
+    },
+    {
+        "year": 2008,
+        "code": "TUN",
+        "medal_count": 1,
+        "country": "Tunisia",
+        "hdi": 0.709,
+        "ratio": 1.4104372355,
+        "ratio_norm": 0.0006716636
+    },
+    {
+        "year": 2008,
+        "code": "TUR",
+        "medal_count": 6,
+        "country": "Turkey",
+        "hdi": 0.721,
+        "ratio": 8.3217753121,
+        "ratio_norm": 0.0157482254
+    },
+    {
+        "year": 2008,
+        "code": "UKR",
+        "medal_count": 45,
+        "country": "Ukraine",
+        "hdi": 0.776,
+        "ratio": 57.9896907216,
+        "ratio_norm": 0.1240950294
+    },
+    {
+        "year": 2008,
+        "code": "USA",
+        "medal_count": 420,
+        "country": "United States",
+        "hdi": 0.914,
+        "ratio": 459.5185995624,
+        "ratio_norm": 1.0
+    },
+    {
+        "year": 2008,
+        "code": "UZB",
+        "medal_count": 4,
+        "country": "Uzbekistan",
+        "hdi": 0.663,
+        "ratio": 6.0331825038,
+        "ratio_norm": 0.0107558331
+    },
+    {
+        "year": 2008,
+        "code": "VEN",
+        "medal_count": 3,
+        "country": "Venezuela",
+        "hdi": 0.759,
+        "ratio": 3.95256917,
+        "ratio_norm": 0.0062171323
+    },
+    {
+        "year": 2008,
+        "code": "VIE",
+        "medal_count": 3,
+        "country": "Vietnam",
+        "hdi": 0.672,
+        "ratio": 4.4642857143,
+        "ratio_norm": 0.0073334033
+    },
+    {
+        "year": 2008,
+        "code": "ZIM",
+        "medal_count": 4,
+        "country": "Zimbabwe",
+        "hdi": 0.456,
+        "ratio": 8.7719298246,
+        "ratio_norm": 0.0167302034
+    },
+    {
+        "year": 2012,
+        "code": "AFG",
+        "medal_count": 1,
+        "country": "Afghanistan",
+        "hdi": 0.484,
+        "ratio": 2.0661157025,
+        "ratio_norm": 0.0026342999
+    },
+    {
+        "year": 2012,
+        "code": "ALG",
+        "medal_count": 1,
+        "country": "Algeria",
+        "hdi": 0.723,
+        "ratio": 1.3831258645,
+        "ratio_norm": 0.0006882998
+    },
+    {
+        "year": 2012,
+        "code": "AND",
+        "medal_count": 1,
+        "country": "Andorra",
+        "hdi": 0.876,
+        "ratio": 1.1415525114,
+        "ratio_norm": 0.0
+    },
+    {
+        "year": 2012,
+        "code": "ARG",
+        "medal_count": 20,
+        "country": "Argentina",
+        "hdi": 0.85,
+        "ratio": 23.5294117647,
+        "ratio_norm": 0.0637883226
+    },
+    {
+        "year": 2012,
+        "code": "ARM",
+        "medal_count": 4,
+        "country": "Armenia",
+        "hdi": 0.761,
+        "ratio": 5.2562417871,
+        "ratio_norm": 0.011723726
+    },
+    {
+        "year": 2012,
+        "code": "AUS",
+        "medal_count": 127,
+        "country": "Australia",
+        "hdi": 0.938,
+        "ratio": 135.39445629,
+        "ratio_norm": 0.3825183748
+    },
+    {
+        "year": 2012,
+        "code": "AUT",
+        "medal_count": 36,
+        "country": "Austria",
+        "hdi": 0.916,
+        "ratio": 39.3013100437,
+        "ratio_norm": 0.1087262027
+    },
+    {
+        "year": 2012,
+        "code": "AZE",
+        "medal_count": 12,
+        "country": "Azerbaijan",
+        "hdi": 0.751,
+        "ratio": 15.9786950732,
+        "ratio_norm": 0.0422745393
+    },
+    {
+        "year": 2012,
+        "code": "BAH",
+        "medal_count": 5,
+        "country": "Bahamas",
+        "hdi": 0.805,
+        "ratio": 6.2111801242,
+        "ratio_norm": 0.0144445719
+    },
+    {
+        "year": 2012,
+        "code": "BEL",
+        "medal_count": 4,
+        "country": "Belgium",
+        "hdi": 0.923,
+        "ratio": 4.3336944745,
+        "ratio_norm": 0.0090951698
+    },
+    {
+        "year": 2012,
+        "code": "BLR",
+        "medal_count": 27,
+        "country": "Belarus",
+        "hdi": 0.818,
+        "ratio": 33.0073349633,
+        "ratio_norm": 0.0907931745
+    },
+    {
+        "year": 2012,
+        "code": "BOT",
+        "medal_count": 3,
+        "country": "Botswana",
+        "hdi": 0.667,
+        "ratio": 4.4977511244,
+        "ratio_norm": 0.0095626061
+    },
+    {
+        "year": 2012,
+        "code": "BRA",
+        "medal_count": 68,
+        "country": "Brazil",
+        "hdi": 0.758,
+        "ratio": 89.709762533,
+        "ratio_norm": 0.2523518434
+    },
+    {
+        "year": 2012,
+        "code": "BRN",
+        "medal_count": 3,
+        "country": "Brunei",
+        "hdi": 0.841,
+        "ratio": 3.5671819263,
+        "ratio_norm": 0.0069111937
+    },
+    {
+        "year": 2012,
+        "code": "BUL",
+        "medal_count": 3,
+        "country": "Bulgaria",
+        "hdi": 0.807,
+        "ratio": 3.717472119,
+        "ratio_norm": 0.0073394061
+    },
+    {
+        "year": 2012,
+        "code": "CAN",
+        "medal_count": 149,
+        "country": "Canada",
+        "hdi": 0.927,
+        "ratio": 160.7335490831,
+        "ratio_norm": 0.4547154619
+    },
+    {
+        "year": 2012,
+        "code": "CHN",
+        "medal_count": 177,
+        "country": "China",
+        "hdi": 0.725,
+        "ratio": 244.1379310345,
+        "ratio_norm": 0.6923543341
+    },
+    {
+        "year": 2012,
+        "code": "CMR",
+        "medal_count": 1,
+        "country": "Cameroon",
+        "hdi": 0.549,
+        "ratio": 1.8214936248,
+        "ratio_norm": 0.0019373136
+    },
+    {
+        "year": 2012,
+        "code": "COL",
+        "medal_count": 10,
+        "country": "Colombia",
+        "hdi": 0.748,
+        "ratio": 13.3689839572,
+        "ratio_norm": 0.0348388532
+    },
+    {
+        "year": 2012,
+        "code": "CUB",
+        "medal_count": 16,
+        "country": "Cuba",
+        "hdi": 0.777,
+        "ratio": 20.592020592,
+        "ratio_norm": 0.0554189982
+    },
+    {
+        "year": 2012,
+        "code": "CYP",
+        "medal_count": 1,
+        "country": "Cyprus",
+        "hdi": 0.872,
+        "ratio": 1.1467889908,
+        "ratio_norm": 0.00001492
+    },
+    {
+        "year": 2012,
+        "code": "CZE",
+        "medal_count": 34,
+        "country": "Czechia",
+        "hdi": 0.885,
+        "ratio": 38.418079096,
+        "ratio_norm": 0.1062096682
+    },
+    {
+        "year": 2012,
+        "code": "DEN",
+        "medal_count": 16,
+        "country": "Denmark",
+        "hdi": 0.938,
+        "ratio": 17.0575692964,
+        "ratio_norm": 0.0453485079
+    },
+    {
+        "year": 2012,
+        "code": "DJI",
+        "medal_count": 1,
+        "country": "Djibouti",
+        "hdi": 0.442,
+        "ratio": 2.2624434389,
+        "ratio_norm": 0.0031936842
+    },
+    {
+        "year": 2012,
+        "code": "DOM",
+        "medal_count": 2,
+        "country": "Dominican Republic",
+        "hdi": 0.727,
+        "ratio": 2.7510316369,
+        "ratio_norm": 0.0045857879
+    },
+    {
+        "year": 2012,
+        "code": "EGY",
+        "medal_count": 9,
+        "country": "Egypt",
+        "hdi": 0.689,
+        "ratio": 13.0624092888,
+        "ratio_norm": 0.0339653492
+    },
+    {
+        "year": 2012,
+        "code": "ESA",
+        "medal_count": 1,
+        "country": "El Salvador",
+        "hdi": 0.666,
+        "ratio": 1.5015015015,
+        "ratio_norm": 0.0010255801
+    },
+    {
+        "year": 2012,
+        "code": "ESP",
+        "medal_count": 68,
+        "country": "Spain",
+        "hdi": 0.881,
+        "ratio": 77.1850170261,
+        "ratio_norm": 0.216665872
+    },
+    {
+        "year": 2012,
+        "code": "EST",
+        "medal_count": 4,
+        "country": "Estonia",
+        "hdi": 0.88,
+        "ratio": 4.5454545455,
+        "ratio_norm": 0.0096985245
+    },
+    {
+        "year": 2012,
+        "code": "ETH",
+        "medal_count": 8,
+        "country": "Ethiopia",
+        "hdi": 0.433,
+        "ratio": 18.4757505774,
+        "ratio_norm": 0.0493892429
+    },
+    {
+        "year": 2012,
+        "code": "FIN",
+        "medal_count": 40,
+        "country": "Finland",
+        "hdi": 0.924,
+        "ratio": 43.29004329,
+        "ratio_norm": 0.1200910501
+    },
+    {
+        "year": 2012,
+        "code": "FRA",
+        "medal_count": 105,
+        "country": "France",
+        "hdi": 0.893,
+        "ratio": 117.5811870101,
+        "ratio_norm": 0.3317641444
+    },
+    {
+        "year": 2012,
+        "code": "GAB",
+        "medal_count": 1,
+        "country": "Gabon",
+        "hdi": 0.699,
+        "ratio": 1.4306151645,
+        "ratio_norm": 0.0008236081
+    },
+    {
+        "year": 2012,
+        "code": "GBR",
+        "medal_count": 148,
+        "country": "United Kingdom",
+        "hdi": 0.917,
+        "ratio": 161.3958560523,
+        "ratio_norm": 0.4566025316
+    },
+    {
+        "year": 2012,
+        "code": "GEO",
+        "medal_count": 6,
+        "country": "Georgia",
+        "hdi": 0.789,
+        "ratio": 7.6045627376,
+        "ratio_norm": 0.0184146495
+    },
+    {
+        "year": 2012,
+        "code": "GER",
+        "medal_count": 143,
+        "country": "Germany",
+        "hdi": 0.944,
+        "ratio": 151.4830508475,
+        "ratio_norm": 0.4283585978
+    },
+    {
+        "year": 2012,
+        "code": "GRE",
+        "medal_count": 4,
+        "country": "Greece",
+        "hdi": 0.874,
+        "ratio": 4.5766590389,
+        "ratio_norm": 0.0097874335
+    },
+    {
+        "year": 2012,
+        "code": "GRN",
+        "medal_count": 1,
+        "country": "Grenada",
+        "hdi": 0.774,
+        "ratio": 1.2919896641,
+        "ratio_norm": 0.0004286311
+    },
+    {
+        "year": 2012,
+        "code": "GUA",
+        "medal_count": 1,
+        "country": "Guatemala",
+        "hdi": 0.631,
+        "ratio": 1.5847860539,
+        "ratio_norm": 0.0012628775
+    },
+    {
+        "year": 2012,
+        "code": "HKG",
+        "medal_count": 5,
+        "country": "Hong Kong",
+        "hdi": 0.923,
+        "ratio": 5.4171180932,
+        "ratio_norm": 0.0121821007
+    },
+    {
+        "year": 2012,
+        "code": "HRV",
+        "medal_count": 36,
+        "country": "Croatia",
+        "hdi": 0.839,
+        "ratio": 42.9082240763,
+        "ratio_norm": 0.1190031566
+    },
+    {
+        "year": 2012,
+        "code": "HUN",
+        "medal_count": 35,
+        "country": "Hungary",
+        "hdi": 0.841,
+        "ratio": 41.6171224732,
+        "ratio_norm": 0.1153245018
+    },
+    {
+        "year": 2012,
+        "code": "INA",
+        "medal_count": 3,
+        "country": "Indonesia",
+        "hdi": 0.686,
+        "ratio": 4.3731778426,
+        "ratio_norm": 0.0092076673
+    },
+    {
+        "year": 2012,
+        "code": "IND",
+        "medal_count": 6,
+        "country": "India",
+        "hdi": 0.609,
+        "ratio": 9.8522167488,
+        "ratio_norm": 0.024818749
+    },
+    {
+        "year": 2012,
+        "code": "IRI",
+        "medal_count": 14,
+        "country": "Iran",
+        "hdi": 0.795,
+        "ratio": 17.6100628931,
+        "ratio_norm": 0.0469226933
+    },
+    {
+        "year": 2012,
+        "code": "IRL",
+        "medal_count": 6,
+        "country": "Ireland",
+        "hdi": 0.911,
+        "ratio": 6.586169045,
+        "ratio_norm": 0.0155130043
+    },
+    {
+        "year": 2012,
+        "code": "ITA",
+        "medal_count": 87,
+        "country": "Italy",
+        "hdi": 0.887,
+        "ratio": 98.083427283,
+        "ratio_norm": 0.276210401
+    },
+    {
+        "year": 2012,
+        "code": "JAM",
+        "medal_count": 27,
+        "country": "Jamaica",
+        "hdi": 0.711,
+        "ratio": 37.9746835443,
+        "ratio_norm": 0.1049463291
+    },
+    {
+        "year": 2012,
+        "code": "JPN",
+        "medal_count": 108,
+        "country": "Japan",
+        "hdi": 0.909,
+        "ratio": 118.8118811881,
+        "ratio_norm": 0.3352706841
+    },
+    {
+        "year": 2012,
+        "code": "KAZ",
+        "medal_count": 15,
+        "country": "Kazakhstan",
+        "hdi": 0.799,
+        "ratio": 18.7734668335,
+        "ratio_norm": 0.0502375071
+    },
+    {
+        "year": 2012,
+        "code": "KEN",
+        "medal_count": 13,
+        "country": "Kenya",
+        "hdi": 0.565,
+        "ratio": 23.0088495575,
+        "ratio_norm": 0.0623051174
+    },
+    {
+        "year": 2012,
+        "code": "KOR",
+        "medal_count": 85,
+        "country": "South Korea",
+        "hdi": 0.901,
+        "ratio": 94.3396226415,
+        "ratio_norm": 0.2655434133
+    },
+    {
+        "year": 2012,
+        "code": "KSA",
+        "medal_count": 4,
+        "country": "Saudi Arabia",
+        "hdi": 0.819,
+        "ratio": 4.884004884,
+        "ratio_norm": 0.0106631347
+    },
+    {
+        "year": 2012,
+        "code": "KUW",
+        "medal_count": 1,
+        "country": "Kuwait",
+        "hdi": 0.822,
+        "ratio": 1.2165450122,
+        "ratio_norm": 0.0002136714
+    },
+    {
+        "year": 2012,
+        "code": "LAT",
+        "medal_count": 19,
+        "country": "Latvia",
+        "hdi": 0.843,
+        "ratio": 22.5385527877,
+        "ratio_norm": 0.0609651303
+    },
+    {
+        "year": 2012,
+        "code": "LTU",
+        "medal_count": 7,
+        "country": "Lithuania",
+        "hdi": 0.862,
+        "ratio": 8.120649652,
+        "ratio_norm": 0.0198851036
+    },
+    {
+        "year": 2012,
+        "code": "MAR",
+        "medal_count": 2,
+        "country": "Morocco",
+        "hdi": 0.629,
+        "ratio": 3.1796502385,
+        "ratio_norm": 0.005807024
+    },
+    {
+        "year": 2012,
+        "code": "MAS",
+        "medal_count": 2,
+        "country": "Malaysia",
+        "hdi": 0.787,
+        "ratio": 2.541296061,
+        "ratio_norm": 0.0039882015
+    },
+    {
+        "year": 2012,
+        "code": "MDA",
+        "medal_count": 1,
+        "country": "Moldova",
+        "hdi": 0.754,
+        "ratio": 1.3262599469,
+        "ratio_norm": 0.0005262753
+    },
+    {
+        "year": 2012,
+        "code": "MEX",
+        "medal_count": 29,
+        "country": "Mexico",
+        "hdi": 0.764,
+        "ratio": 37.9581151832,
+        "ratio_norm": 0.1048991219
+    },
+    {
+        "year": 2012,
+        "code": "MGL",
+        "medal_count": 5,
+        "country": "Mongolia",
+        "hdi": 0.735,
+        "ratio": 6.8027210884,
+        "ratio_norm": 0.0161300124
+    },
+    {
+        "year": 2012,
+        "code": "MNE",
+        "medal_count": 14,
+        "country": "Montenegro",
+        "hdi": 0.825,
+        "ratio": 16.9696969697,
+        "ratio_norm": 0.0450981388
+    },
+    {
+        "year": 2012,
+        "code": "MON",
+        "medal_count": 1,
+        "country": null,
+        "hdi": null,
+        "ratio": null,
+        "ratio_norm": null
+    },
+    {
+        "year": 2012,
+        "code": "NED",
+        "medal_count": 102,
+        "country": "Netherlands",
+        "hdi": 0.935,
+        "ratio": 109.0909090909,
+        "ratio_norm": 0.3075733282
+    },
+    {
+        "year": 2012,
+        "code": "NOR",
+        "medal_count": 56,
+        "country": "Norway",
+        "hdi": 0.95,
+        "ratio": 58.9473684211,
+        "ratio_norm": 0.1647024841
+    },
+    {
+        "year": 2012,
+        "code": "NZL",
+        "medal_count": 28,
+        "country": "New Zealand",
+        "hdi": 0.929,
+        "ratio": 30.1399354144,
+        "ratio_norm": 0.0826232728
+    },
+    {
+        "year": 2012,
+        "code": "POL",
+        "medal_count": 25,
+        "country": "Poland",
+        "hdi": 0.863,
+        "ratio": 28.9687137891,
+        "ratio_norm": 0.0792861846
+    },
+    {
+        "year": 2012,
+        "code": "POR",
+        "medal_count": 2,
+        "country": "Portugal",
+        "hdi": 0.844,
+        "ratio": 2.3696682464,
+        "ratio_norm": 0.0034991931
+    },
+    {
+        "year": 2012,
+        "code": "QAT",
+        "medal_count": 2,
+        "country": "Qatar",
+        "hdi": 0.846,
+        "ratio": 2.3640661939,
+        "ratio_norm": 0.0034832315
+    },
+    {
+        "year": 2012,
+        "code": "ROU",
+        "medal_count": 14,
+        "country": "Romania",
+        "hdi": 0.817,
+        "ratio": 17.1358629131,
+        "ratio_norm": 0.045571585
+    },
+    {
+        "year": 2012,
+        "code": "RSA",
+        "medal_count": 9,
+        "country": "South Africa",
+        "hdi": 0.696,
+        "ratio": 12.9310344828,
+        "ratio_norm": 0.0335910312
+    },
+    {
+        "year": 2012,
+        "code": "RUS",
+        "medal_count": 204,
+        "country": "Russia",
+        "hdi": 0.825,
+        "ratio": 247.2727272727,
+        "ratio_norm": 0.7012861123
+    },
+    {
+        "year": 2012,
+        "code": "SGP",
+        "medal_count": 4,
+        "country": "Singapore",
+        "hdi": 0.933,
+        "ratio": 4.2872454448,
+        "ratio_norm": 0.0089628255
+    },
+    {
+        "year": 2012,
+        "code": "SLO",
+        "medal_count": 20,
+        "country": "Slovenia",
+        "hdi": 0.897,
+        "ratio": 22.2965440357,
+        "ratio_norm": 0.0602755899
+    },
+    {
+        "year": 2012,
+        "code": "SRB",
+        "medal_count": 16,
+        "country": "Serbia",
+        "hdi": 0.788,
+        "ratio": 20.3045685279,
+        "ratio_norm": 0.0545999791
+    },
+    {
+        "year": 2012,
+        "code": "SUI",
+        "medal_count": 38,
+        "country": "Switzerland",
+        "hdi": 0.949,
+        "ratio": 40.0421496312,
+        "ratio_norm": 0.1108370305
+    },
+    {
+        "year": 2012,
+        "code": "SVK",
+        "medal_count": 8,
+        "country": "Slovakia",
+        "hdi": 0.856,
+        "ratio": 9.3457943925,
+        "ratio_norm": 0.0233758316
+    },
+    {
+        "year": 2012,
+        "code": "SWE",
+        "medal_count": 77,
+        "country": "Sweden",
+        "hdi": 0.92,
+        "ratio": 83.6956521739,
+        "ratio_norm": 0.2352162162
+    },
+    {
+        "year": 2012,
+        "code": "THA",
+        "medal_count": 5,
+        "country": "Thailand",
+        "hdi": 0.75,
+        "ratio": 6.6666666667,
+        "ratio_norm": 0.0157423611
+    },
+    {
+        "year": 2012,
+        "code": "TJK",
+        "medal_count": 1,
+        "country": "Tajikistan",
+        "hdi": 0.649,
+        "ratio": 1.5408320493,
+        "ratio_norm": 0.0011376421
+    },
+    {
+        "year": 2012,
+        "code": "TTO",
+        "medal_count": 12,
+        "country": "Trinidad and Tobago",
+        "hdi": 0.796,
+        "ratio": 15.0753768844,
+        "ratio_norm": 0.0397007715
+    },
+    {
+        "year": 2012,
+        "code": "TUN",
+        "medal_count": 3,
+        "country": "Tunisia",
+        "hdi": 0.72,
+        "ratio": 4.1666666667,
+        "ratio_norm": 0.0086192679
+    },
+    {
+        "year": 2012,
+        "code": "TUR",
+        "medal_count": 3,
+        "country": "Turkey",
+        "hdi": 0.772,
+        "ratio": 3.8860103627,
+        "ratio_norm": 0.0078196115
+    },
+    {
+        "year": 2012,
+        "code": "UGA",
+        "medal_count": 1,
+        "country": "Uganda",
+        "hdi": 0.526,
+        "ratio": 1.9011406844,
+        "ratio_norm": 0.0021642469
+    },
+    {
+        "year": 2012,
+        "code": "UKR",
+        "medal_count": 43,
+        "country": "Ukraine",
+        "hdi": 0.789,
+        "ratio": 54.4993662864,
+        "ratio_norm": 0.1520290708
+    },
+    {
+        "year": 2012,
+        "code": "USA",
+        "medal_count": 325,
+        "country": "United States",
+        "hdi": 0.923,
+        "ratio": 352.1126760563,
+        "ratio_norm": 1.0
+    },
+    {
+        "year": 2012,
+        "code": "UZB",
+        "medal_count": 4,
+        "country": "Uzbekistan",
+        "hdi": 0.692,
+        "ratio": 5.7803468208,
+        "ratio_norm": 0.0132170256
+    },
+    {
+        "year": 2012,
+        "code": "VEN",
+        "medal_count": 5,
+        "country": "Venezuela",
+        "hdi": 0.772,
+        "ratio": 6.4766839378,
+        "ratio_norm": 0.0152010552
+    },
+    {
+        "year": 2012,
+        "code": "VIE",
+        "medal_count": 2,
+        "country": "Vietnam",
+        "hdi": 0.698,
+        "ratio": 2.8653295129,
+        "ratio_norm": 0.0049114496
+    },
+    {
+        "year": 2016,
+        "code": "ALG",
+        "medal_count": 2,
+        "country": "Algeria",
+        "hdi": 0.743,
+        "ratio": 2.6917900404,
+        "ratio_norm": 0.0045636419
+    },
+    {
+        "year": 2016,
+        "code": "ARG",
+        "medal_count": 22,
+        "country": "Argentina",
+        "hdi": 0.857,
+        "ratio": 25.6709451575,
+        "ratio_norm": 0.0692523959
+    },
+    {
+        "year": 2016,
+        "code": "ARM",
+        "medal_count": 4,
+        "country": "Armenia",
+        "hdi": 0.783,
+        "ratio": 5.1085568327,
+        "ratio_norm": 0.0113670963
+    },
+    {
+        "year": 2016,
+        "code": "AUS",
+        "medal_count": 86,
+        "country": "Australia",
+        "hdi": 0.939,
+        "ratio": 91.5867944622,
+        "ratio_norm": 0.2548124887
+    },
+    {
+        "year": 2016,
+        "code": "AUT",
+        "medal_count": 30,
+        "country": "Austria",
+        "hdi": 0.921,
+        "ratio": 32.5732899023,
+        "ratio_norm": 0.0886832269
+    },
+    {
+        "year": 2016,
+        "code": "AZE",
+        "medal_count": 18,
+        "country": "Azerbaijan",
+        "hdi": 0.772,
+        "ratio": 23.3160621762,
+        "ratio_norm": 0.062623151
+    },
+    {
+        "year": 2016,
+        "code": "BAH",
+        "medal_count": 6,
+        "country": "Bahamas",
+        "hdi": 0.808,
+        "ratio": 7.4257425743,
+        "ratio_norm": 0.0178902194
+    },
+    {
+        "year": 2016,
+        "code": "BDI",
+        "medal_count": 1,
+        "country": "Burundi",
+        "hdi": 0.436,
+        "ratio": 2.2935779817,
+        "ratio_norm": 0.0034426328
+    },
+    {
+        "year": 2016,
+        "code": "BEL",
+        "medal_count": 22,
+        "country": "Belgium",
+        "hdi": 0.936,
+        "ratio": 23.5042735043,
+        "ratio_norm": 0.0631529858
+    },
+    {
+        "year": 2016,
+        "code": "BLR",
+        "medal_count": 18,
+        "country": "Belarus",
+        "hdi": 0.825,
+        "ratio": 21.8181818182,
+        "ratio_norm": 0.0584064593
+    },
+    {
+        "year": 2016,
+        "code": "BRA",
+        "medal_count": 49,
+        "country": "Brazil",
+        "hdi": 0.765,
+        "ratio": 64.0522875817,
+        "ratio_norm": 0.1772999374
+    },
+    {
+        "year": 2016,
+        "code": "BRN",
+        "medal_count": 2,
+        "country": "Brunei",
+        "hdi": 0.838,
+        "ratio": 2.3866348449,
+        "ratio_norm": 0.0037045978
+    },
+    {
+        "year": 2016,
+        "code": "BUL",
+        "medal_count": 7,
+        "country": "Bulgaria",
+        "hdi": 0.827,
+        "ratio": 8.4643288996,
+        "ratio_norm": 0.0208139498
+    },
+    {
+        "year": 2016,
+        "code": "CAN",
+        "medal_count": 162,
+        "country": "Canada",
+        "hdi": 0.933,
+        "ratio": 173.6334405145,
+        "ratio_norm": 0.4857824818
+    },
+    {
+        "year": 2016,
+        "code": "CHN",
+        "medal_count": 132,
+        "country": "China",
+        "hdi": 0.758,
+        "ratio": 174.1424802111,
+        "ratio_norm": 0.4872154825
+    },
+    {
+        "year": 2016,
+        "code": "CIV",
+        "medal_count": 2,
+        "country": "Cote d'Ivoire",
+        "hdi": 0.53,
+        "ratio": 3.7735849057,
+        "ratio_norm": 0.007609009
+    },
+    {
+        "year": 2016,
+        "code": "COL",
+        "medal_count": 8,
+        "country": "Colombia",
+        "hdi": 0.772,
+        "ratio": 10.3626943005,
+        "ratio_norm": 0.0261580494
+    },
+    {
+        "year": 2016,
+        "code": "CUB",
+        "medal_count": 11,
+        "country": "Cuba",
+        "hdi": 0.767,
+        "ratio": 14.3415906128,
+        "ratio_norm": 0.0373590636
+    },
+    {
+        "year": 2016,
+        "code": "CZE",
+        "medal_count": 30,
+        "country": "Czechia",
+        "hdi": 0.902,
+        "ratio": 33.2594235033,
+        "ratio_norm": 0.0906147656
+    },
+    {
+        "year": 2016,
+        "code": "DEN",
+        "medal_count": 41,
+        "country": "Denmark",
+        "hdi": 0.951,
+        "ratio": 43.1125131441,
+        "ratio_norm": 0.1183522559
+    },
+    {
+        "year": 2016,
+        "code": "DOM",
+        "medal_count": 1,
+        "country": "Dominican Republic",
+        "hdi": 0.766,
+        "ratio": 1.3054830287,
+        "ratio_norm": 0.000661041
+    },
+    {
+        "year": 2016,
+        "code": "EGY",
+        "medal_count": 3,
+        "country": "Egypt",
+        "hdi": 0.713,
+        "ratio": 4.2075736325,
+        "ratio_norm": 0.0088307332
+    },
+    {
+        "year": 2016,
+        "code": "ESP",
+        "medal_count": 47,
+        "country": "Spain",
+        "hdi": 0.9,
+        "ratio": 52.2222222222,
+        "ratio_norm": 0.1439970512
+    },
+    {
+        "year": 2016,
+        "code": "EST",
+        "medal_count": 4,
+        "country": "Estonia",
+        "hdi": 0.89,
+        "ratio": 4.4943820225,
+        "ratio_norm": 0.0096381292
+    },
+    {
+        "year": 2016,
+        "code": "ETH",
+        "medal_count": 8,
+        "country": "Ethiopia",
+        "hdi": 0.463,
+        "ratio": 17.2786177106,
+        "ratio_norm": 0.0456271058
+    },
+    {
+        "year": 2016,
+        "code": "FIJ",
+        "medal_count": 13,
+        "country": "Fiji",
+        "hdi": 0.719,
+        "ratio": 18.0806675939,
+        "ratio_norm": 0.0478849611
+    },
+    {
+        "year": 2016,
+        "code": "FIN",
+        "medal_count": 28,
+        "country": "Finland",
+        "hdi": 0.94,
+        "ratio": 29.7872340426,
+        "ratio_norm": 0.0808401848
+    },
+    {
+        "year": 2016,
+        "code": "FRA",
+        "medal_count": 123,
+        "country": "France",
+        "hdi": 0.905,
+        "ratio": 135.9116022099,
+        "ratio_norm": 0.3795915142
+    },
+    {
+        "year": 2016,
+        "code": "GBR",
+        "medal_count": 150,
+        "country": "United Kingdom",
+        "hdi": 0.934,
+        "ratio": 160.5995717345,
+        "ratio_norm": 0.4490907616
+    },
+    {
+        "year": 2016,
+        "code": "GEO",
+        "medal_count": 7,
+        "country": "Georgia",
+        "hdi": 0.809,
+        "ratio": 8.652657602,
+        "ratio_norm": 0.0213441151
+    },
+    {
+        "year": 2016,
+        "code": "GER",
+        "medal_count": 242,
+        "country": "Germany",
+        "hdi": 0.949,
+        "ratio": 255.0052687039,
+        "ratio_norm": 0.7148527912
+    },
+    {
+        "year": 2016,
+        "code": "GRE",
+        "medal_count": 7,
+        "country": "Greece",
+        "hdi": 0.884,
+        "ratio": 7.9185520362,
+        "ratio_norm": 0.0192775302
+    },
+    {
+        "year": 2016,
+        "code": "GRN",
+        "medal_count": 1,
+        "country": "Grenada",
+        "hdi": 0.784,
+        "ratio": 1.2755102041,
+        "ratio_norm": 0.0005766643
+    },
+    {
+        "year": 2016,
+        "code": "HRV",
+        "medal_count": 24,
+        "country": "Croatia",
+        "hdi": 0.856,
+        "ratio": 28.0373831776,
+        "ratio_norm": 0.0759141694
+    },
+    {
+        "year": 2016,
+        "code": "HUN",
+        "medal_count": 32,
+        "country": "Hungary",
+        "hdi": 0.851,
+        "ratio": 37.6028202115,
+        "ratio_norm": 0.1028418871
+    },
+    {
+        "year": 2016,
+        "code": "INA",
+        "medal_count": 4,
+        "country": "Indonesia",
+        "hdi": 0.705,
+        "ratio": 5.6737588652,
+        "ratio_norm": 0.0129581998
+    },
+    {
+        "year": 2016,
+        "code": "IND",
+        "medal_count": 2,
+        "country": "India",
+        "hdi": 0.644,
+        "ratio": 3.1055900621,
+        "ratio_norm": 0.0057285328
+    },
+    {
+        "year": 2016,
+        "code": "IRI",
+        "medal_count": 8,
+        "country": "Iran",
+        "hdi": 0.791,
+        "ratio": 10.1137800253,
+        "ratio_norm": 0.0254573293
+    },
+    {
+        "year": 2016,
+        "code": "IRL",
+        "medal_count": 3,
+        "country": "Ireland",
+        "hdi": 0.936,
+        "ratio": 3.2051282051,
+        "ratio_norm": 0.0060087432
+    },
+    {
+        "year": 2016,
+        "code": "ISR",
+        "medal_count": 2,
+        "country": "Israel",
+        "hdi": 0.905,
+        "ratio": 2.2099447514,
+        "ratio_norm": 0.0032071964
+    },
+    {
+        "year": 2016,
+        "code": "ITA",
+        "medal_count": 87,
+        "country": "Italy",
+        "hdi": 0.894,
+        "ratio": 97.3154362416,
+        "ratio_norm": 0.2709392217
+    },
+    {
+        "year": 2016,
+        "code": "JAM",
+        "medal_count": 30,
+        "country": "Jamaica",
+        "hdi": 0.714,
+        "ratio": 42.0168067227,
+        "ratio_norm": 0.1152677264
+    },
+    {
+        "year": 2016,
+        "code": "JOR",
+        "medal_count": 1,
+        "country": "Jordan",
+        "hdi": 0.745,
+        "ratio": 1.3422818792,
+        "ratio_norm": 0.0007646336
+    },
+    {
+        "year": 2016,
+        "code": "JPN",
+        "medal_count": 85,
+        "country": "Japan",
+        "hdi": 0.918,
+        "ratio": 92.5925925926,
+        "ratio_norm": 0.2576439169
+    },
+    {
+        "year": 2016,
+        "code": "KAZ",
+        "medal_count": 19,
+        "country": "Kazakhstan",
+        "hdi": 0.82,
+        "ratio": 23.1707317073,
+        "ratio_norm": 0.0622140304
+    },
+    {
+        "year": 2016,
+        "code": "KEN",
+        "medal_count": 13,
+        "country": "Kenya",
+        "hdi": 0.594,
+        "ratio": 21.8855218855,
+        "ratio_norm": 0.0585960287
+    },
+    {
+        "year": 2016,
+        "code": "KGZ",
+        "medal_count": 1,
+        "country": "Kyrgyzstan",
+        "hdi": 0.7,
+        "ratio": 1.4285714286,
+        "ratio_norm": 0.0010075478
+    },
+    {
+        "year": 2016,
+        "code": "KOR",
+        "medal_count": 69,
+        "country": "South Korea",
+        "hdi": 0.918,
+        "ratio": 75.1633986928,
+        "ratio_norm": 0.2085788913
+    },
+    {
+        "year": 2016,
+        "code": "LAT",
+        "medal_count": 6,
+        "country": "Latvia",
+        "hdi": 0.864,
+        "ratio": 6.9444444444,
+        "ratio_norm": 0.0165353142
+    },
+    {
+        "year": 2016,
+        "code": "LIE",
+        "medal_count": 1,
+        "country": "Liechtenstein",
+        "hdi": 0.926,
+        "ratio": 1.0799136069,
+        "ratio_norm": 0.0000260392
+    },
+    {
+        "year": 2016,
+        "code": "LTU",
+        "medal_count": 7,
+        "country": "Lithuania",
+        "hdi": 0.875,
+        "ratio": 8.0,
+        "ratio_norm": 0.0195068148
+    },
+    {
+        "year": 2016,
+        "code": "MAR",
+        "medal_count": 1,
+        "country": "Morocco",
+        "hdi": 0.665,
+        "ratio": 1.5037593985,
+        "ratio_norm": 0.0012192099
+    },
+    {
+        "year": 2016,
+        "code": "MAS",
+        "medal_count": 8,
+        "country": "Malaysia",
+        "hdi": 0.805,
+        "ratio": 9.9378881988,
+        "ratio_norm": 0.0249621752
+    },
+    {
+        "year": 2016,
+        "code": "MEX",
+        "medal_count": 5,
+        "country": "Mexico",
+        "hdi": 0.778,
+        "ratio": 6.4267352185,
+        "ratio_norm": 0.0150779079
+    },
+    {
+        "year": 2016,
+        "code": "MGL",
+        "medal_count": 2,
+        "country": "Mongolia",
+        "hdi": 0.759,
+        "ratio": 2.6350461133,
+        "ratio_norm": 0.0044039018
+    },
+    {
+        "year": 2016,
+        "code": "NED",
+        "medal_count": 77,
+        "country": "Netherlands",
+        "hdi": 0.941,
+        "ratio": 81.8278427205,
+        "ratio_norm": 0.2273400066
+    },
+    {
+        "year": 2016,
+        "code": "NGR",
+        "medal_count": 18,
+        "country": "Nigeria",
+        "hdi": 0.532,
+        "ratio": 33.8345864662,
+        "ratio_norm": 0.0922339103
+    },
+    {
+        "year": 2016,
+        "code": "NIG",
+        "medal_count": 1,
+        "country": "Niger",
+        "hdi": 0.38,
+        "ratio": 2.6315789474,
+        "ratio_norm": 0.0043941413
+    },
+    {
+        "year": 2016,
+        "code": "NOR",
+        "medal_count": 89,
+        "country": "Norway",
+        "hdi": 0.962,
+        "ratio": 92.5155925156,
+        "ratio_norm": 0.2574271536
+    },
+    {
+        "year": 2016,
+        "code": "NZL",
+        "medal_count": 40,
+        "country": "New Zealand",
+        "hdi": 0.938,
+        "ratio": 42.6439232409,
+        "ratio_norm": 0.1170331257
+    },
+    {
+        "year": 2016,
+        "code": "PHI",
+        "medal_count": 1,
+        "country": "Philippines",
+        "hdi": 0.69,
+        "ratio": 1.4492753623,
+        "ratio_norm": 0.0010658316
+    },
+    {
+        "year": 2016,
+        "code": "POL",
+        "medal_count": 21,
+        "country": "Poland",
+        "hdi": 0.884,
+        "ratio": 23.7556561086,
+        "ratio_norm": 0.0638606545
+    },
+    {
+        "year": 2016,
+        "code": "POR",
+        "medal_count": 1,
+        "country": "Portugal",
+        "hdi": 0.859,
+        "ratio": 1.1641443539,
+        "ratio_norm": 0.0002631576
+    },
+    {
+        "year": 2016,
+        "code": "QAT",
+        "medal_count": 1,
+        "country": "Qatar",
+        "hdi": 0.861,
+        "ratio": 1.1614401858,
+        "ratio_norm": 0.0002555451
+    },
+    {
+        "year": 2016,
+        "code": "ROU",
+        "medal_count": 16,
+        "country": "Romania",
+        "hdi": 0.823,
+        "ratio": 19.4410692588,
+        "ratio_norm": 0.0517146358
+    },
+    {
+        "year": 2016,
+        "code": "RSA",
+        "medal_count": 23,
+        "country": "South Africa",
+        "hdi": 0.722,
+        "ratio": 31.8559556787,
+        "ratio_norm": 0.0866638552
+    },
+    {
+        "year": 2016,
+        "code": "RUS",
+        "medal_count": 178,
+        "country": "Russia",
+        "hdi": 0.835,
+        "ratio": 213.1736526946,
+        "ratio_norm": 0.5970923644
+    },
+    {
+        "year": 2016,
+        "code": "SGP",
+        "medal_count": 1,
+        "country": "Singapore",
+        "hdi": 0.934,
+        "ratio": 1.0706638116,
+        "ratio_norm": 0.0
+    },
+    {
+        "year": 2016,
+        "code": "SLO",
+        "medal_count": 11,
+        "country": "Slovenia",
+        "hdi": 0.914,
+        "ratio": 12.0350109409,
+        "ratio_norm": 0.0308657977
+    },
+    {
+        "year": 2016,
+        "code": "SRB",
+        "medal_count": 54,
+        "country": "Serbia",
+        "hdi": 0.806,
+        "ratio": 66.9975186104,
+        "ratio_norm": 0.1855910745
+    },
+    {
+        "year": 2016,
+        "code": "SUI",
+        "medal_count": 40,
+        "country": "Switzerland",
+        "hdi": 0.959,
+        "ratio": 41.7101147028,
+        "ratio_norm": 0.1144043559
+    },
+    {
+        "year": 2016,
+        "code": "SVK",
+        "medal_count": 11,
+        "country": "Slovakia",
+        "hdi": 0.864,
+        "ratio": 12.7314814815,
+        "ratio_norm": 0.032826436
+    },
+    {
+        "year": 2016,
+        "code": "SWE",
+        "medal_count": 58,
+        "country": "Sweden",
+        "hdi": 0.947,
+        "ratio": 61.2460401267,
+        "ratio_norm": 0.1694000538
+    },
+    {
+        "year": 2016,
+        "code": "THA",
+        "medal_count": 6,
+        "country": "Thailand",
+        "hdi": 0.792,
+        "ratio": 7.5757575758,
+        "ratio_norm": 0.0183125275
+    },
+    {
+        "year": 2016,
+        "code": "TJK",
+        "medal_count": 1,
+        "country": "Tajikistan",
+        "hdi": 0.661,
+        "ratio": 1.5128593041,
+        "ratio_norm": 0.0012448271
+    },
+    {
+        "year": 2016,
+        "code": "TTO",
+        "medal_count": 1,
+        "country": "Trinidad and Tobago",
+        "hdi": 0.806,
+        "ratio": 1.2406947891,
+        "ratio_norm": 0.0004786552
+    },
+    {
+        "year": 2016,
+        "code": "TUN",
+        "medal_count": 3,
+        "country": "Tunisia",
+        "hdi": 0.733,
+        "ratio": 4.0927694407,
+        "ratio_norm": 0.0085075472
+    },
+    {
+        "year": 2016,
+        "code": "TUR",
+        "medal_count": 8,
+        "country": "Turkey",
+        "hdi": 0.826,
+        "ratio": 9.6852300242,
+        "ratio_norm": 0.0242509157
+    },
+    {
+        "year": 2016,
+        "code": "UAE",
+        "medal_count": 1,
+        "country": "United Arab Emirates",
+        "hdi": 0.861,
+        "ratio": 1.1614401858,
+        "ratio_norm": 0.0002555451
+    },
+    {
+        "year": 2016,
+        "code": "UKR",
+        "medal_count": 16,
+        "country": "Ukraine",
+        "hdi": 0.78,
+        "ratio": 20.5128205128,
+        "ratio_norm": 0.054731729
+    },
+    {
+        "year": 2016,
+        "code": "USA",
+        "medal_count": 331,
+        "country": "United States",
+        "hdi": 0.929,
+        "ratio": 356.2970936491,
+        "ratio_norm": 1.0
+    },
+    {
+        "year": 2016,
+        "code": "UZB",
+        "medal_count": 13,
+        "country": "Uzbekistan",
+        "hdi": 0.714,
+        "ratio": 18.2072829132,
+        "ratio_norm": 0.0482413966
+    },
+    {
+        "year": 2016,
+        "code": "VEN",
+        "medal_count": 3,
+        "country": "Venezuela",
+        "hdi": 0.761,
+        "ratio": 3.9421813403,
+        "ratio_norm": 0.0080836258
+    },
+    {
+        "year": 2016,
+        "code": "VIE",
+        "medal_count": 2,
+        "country": "Vietnam",
+        "hdi": 0.723,
+        "ratio": 2.7662517289,
+        "ratio_norm": 0.0047732595
+    },
+    {
+        "year": 2020,
+        "code": "ARG",
+        "medal_count": 34,
+        "country": "Argentina",
+        "hdi": 0.851,
+        "ratio": 39.9529964747,
+        "ratio_norm": 0.0996132924
+    },
+    {
+        "year": 2020,
+        "code": "ARM",
+        "medal_count": 4,
+        "country": "Armenia",
+        "hdi": 0.761,
+        "ratio": 5.2562417871,
+        "ratio_norm": 0.0107099259
+    },
+    {
+        "year": 2020,
+        "code": "AUS",
+        "medal_count": 129,
+        "country": "Australia",
+        "hdi": 0.95,
+        "ratio": 135.7894736842,
+        "ratio_norm": 0.3451747442
+    },
+    {
+        "year": 2020,
+        "code": "AUT",
+        "medal_count": 61,
+        "country": "Austria",
+        "hdi": 0.925,
+        "ratio": 65.9459459459,
+        "ratio_norm": 0.1662149308
+    },
+    {
+        "year": 2020,
+        "code": "AZE",
+        "medal_count": 7,
+        "country": "Azerbaijan",
+        "hdi": 0.757,
+        "ratio": 9.2470277411,
+        "ratio_norm": 0.020935502
+    },
+    {
+        "year": 2020,
+        "code": "BAH",
+        "medal_count": 2,
+        "country": "Bahamas",
+        "hdi": 0.797,
+        "ratio": 2.5094102886,
+        "ratio_norm": 0.0036717297
+    },
+    {
+        "year": 2020,
+        "code": "BEL",
+        "medal_count": 28,
+        "country": "Belgium",
+        "hdi": 0.939,
+        "ratio": 29.8189563365,
+        "ratio_norm": 0.0736468787
+    },
+    {
+        "year": 2020,
+        "code": "BER",
+        "medal_count": 1,
+        "country": null,
+        "hdi": null,
+        "ratio": null,
+        "ratio_norm": null
+    },
+    {
+        "year": 2020,
+        "code": "BLR",
+        "medal_count": 13,
+        "country": "Belarus",
+        "hdi": 0.815,
+        "ratio": 15.9509202454,
+        "ratio_norm": 0.038112861
+    },
+    {
+        "year": 2020,
+        "code": "BOT",
+        "medal_count": 4,
+        "country": "Botswana",
+        "hdi": 0.718,
+        "ratio": 5.5710306407,
+        "ratio_norm": 0.0115165082
+    },
+    {
+        "year": 2020,
+        "code": "BRA",
+        "medal_count": 54,
+        "country": "Brazil",
+        "hdi": 0.77,
+        "ratio": 70.1298701299,
+        "ratio_norm": 0.1769353843
+    },
+    {
+        "year": 2020,
+        "code": "BRN",
+        "medal_count": 1,
+        "country": "Brunei",
+        "hdi": 0.836,
+        "ratio": 1.1961722488,
+        "ratio_norm": 0.0003068247
+    },
+    {
+        "year": 2020,
+        "code": "BUL",
+        "medal_count": 11,
+        "country": "Bulgaria",
+        "hdi": 0.826,
+        "ratio": 13.3171912833,
+        "ratio_norm": 0.031364467
+    },
+    {
+        "year": 2020,
+        "code": "BUR",
+        "medal_count": 1,
+        "country": "Burkina Faso",
+        "hdi": 0.453,
+        "ratio": 2.2075055188,
+        "ratio_norm": 0.0028981602
+    },
+    {
+        "year": 2020,
+        "code": "CAN",
+        "medal_count": 172,
+        "country": "Canada",
+        "hdi": 0.931,
+        "ratio": 184.7475832438,
+        "ratio_norm": 0.4706199276
+    },
+    {
+        "year": 2020,
+        "code": "CHN",
+        "medal_count": 173,
+        "country": "China",
+        "hdi": 0.786,
+        "ratio": 220.1017811705,
+        "ratio_norm": 0.5612078584
+    },
+    {
+        "year": 2020,
+        "code": "CIV",
+        "medal_count": 1,
+        "country": "Cote d'Ivoire",
+        "hdi": 0.553,
+        "ratio": 1.808318264,
+        "ratio_norm": 0.0018753242
+    },
+    {
+        "year": 2020,
+        "code": "COL",
+        "medal_count": 6,
+        "country": "Colombia",
+        "hdi": 0.764,
+        "ratio": 7.8534031414,
+        "ratio_norm": 0.0173646228
+    },
+    {
+        "year": 2020,
+        "code": "CUB",
+        "medal_count": 16,
+        "country": "Cuba",
+        "hdi": 0.762,
+        "ratio": 20.9973753281,
+        "ratio_norm": 0.0510433743
+    },
+    {
+        "year": 2020,
+        "code": "CZE",
+        "medal_count": 22,
+        "country": "Czechia",
+        "hdi": 0.898,
+        "ratio": 24.4988864143,
+        "ratio_norm": 0.0600152832
+    },
+    {
+        "year": 2020,
+        "code": "DEN",
+        "medal_count": 32,
+        "country": "Denmark",
+        "hdi": 0.954,
+        "ratio": 33.5429769392,
+        "ratio_norm": 0.083188923
+    },
+    {
+        "year": 2020,
+        "code": "DOM",
+        "medal_count": 32,
+        "country": "Dominican Republic",
+        "hdi": 0.767,
+        "ratio": 41.7209908735,
+        "ratio_norm": 0.1041434179
+    },
+    {
+        "year": 2020,
+        "code": "ECU",
+        "medal_count": 3,
+        "country": "Ecuador",
+        "hdi": 0.74,
+        "ratio": 4.0540540541,
+        "ratio_norm": 0.0076295647
+    },
+    {
+        "year": 2020,
+        "code": "EGY",
+        "medal_count": 4,
+        "country": "Egypt",
+        "hdi": 0.736,
+        "ratio": 5.4347826087,
+        "ratio_norm": 0.0111674004
+    },
+    {
+        "year": 2020,
+        "code": "ESP",
+        "medal_count": 81,
+        "country": "Spain",
+        "hdi": 0.901,
+        "ratio": 89.9001109878,
+        "ratio_norm": 0.2275925995
+    },
+    {
+        "year": 2020,
+        "code": "EST",
+        "medal_count": 10,
+        "country": "Estonia",
+        "hdi": 0.901,
+        "ratio": 11.0987791343,
+        "ratio_norm": 0.0256802378
+    },
+    {
+        "year": 2020,
+        "code": "ETH",
+        "medal_count": 4,
+        "country": "Ethiopia",
+        "hdi": 0.486,
+        "ratio": 8.2304526749,
+        "ratio_norm": 0.0183307355
+    },
+    {
+        "year": 2020,
+        "code": "FIJ",
+        "medal_count": 26,
+        "country": "Fiji",
+        "hdi": 0.718,
+        "ratio": 36.2116991643,
+        "ratio_norm": 0.0900269801
+    },
+    {
+        "year": 2020,
+        "code": "FIN",
+        "medal_count": 63,
+        "country": "Finland",
+        "hdi": 0.947,
+        "ratio": 66.5258711721,
+        "ratio_norm": 0.1677008711
+    },
+    {
+        "year": 2020,
+        "code": "FRA",
+        "medal_count": 188,
+        "country": "France",
+        "hdi": 0.909,
+        "ratio": 206.8206820682,
+        "ratio_norm": 0.5271777472
+    },
+    {
+        "year": 2020,
+        "code": "GBR",
+        "medal_count": 141,
+        "country": "United Kingdom",
+        "hdi": 0.93,
+        "ratio": 151.6129032258,
+        "ratio_norm": 0.3857190593
+    },
+    {
+        "year": 2020,
+        "code": "GEO",
+        "medal_count": 12,
+        "country": "Georgia",
+        "hdi": 0.822,
+        "ratio": 14.598540146,
+        "ratio_norm": 0.0346476625
+    },
+    {
+        "year": 2020,
+        "code": "GER",
+        "medal_count": 165,
+        "country": "Germany",
+        "hdi": 0.955,
+        "ratio": 172.7748691099,
+        "ratio_norm": 0.4399422863
+    },
+    {
+        "year": 2020,
+        "code": "GHA",
+        "medal_count": 1,
+        "country": "Ghana",
+        "hdi": 0.614,
+        "ratio": 1.6286644951,
+        "ratio_norm": 0.001414998
+    },
+    {
+        "year": 2020,
+        "code": "GRE",
+        "medal_count": 16,
+        "country": "Greece",
+        "hdi": 0.896,
+        "ratio": 17.8571428571,
+        "ratio_norm": 0.0429971682
+    },
+    {
+        "year": 2020,
+        "code": "GRN",
+        "medal_count": 1,
+        "country": "Grenada",
+        "hdi": 0.782,
+        "ratio": 1.2787723785,
+        "ratio_norm": 0.0005184707
+    },
+    {
+        "year": 2020,
+        "code": "HKG",
+        "medal_count": 10,
+        "country": "Hong Kong",
+        "hdi": 0.95,
+        "ratio": 10.5263157895,
+        "ratio_norm": 0.024213417
+    },
+    {
+        "year": 2020,
+        "code": "HRV",
+        "medal_count": 10,
+        "country": "Croatia",
+        "hdi": 0.867,
+        "ratio": 11.5340253749,
+        "ratio_norm": 0.0267954676
+    },
+    {
+        "year": 2020,
+        "code": "HUN",
+        "medal_count": 61,
+        "country": "Hungary",
+        "hdi": 0.857,
+        "ratio": 71.178529755,
+        "ratio_norm": 0.179622361
+    },
+    {
+        "year": 2020,
+        "code": "INA",
+        "medal_count": 5,
+        "country": "Indonesia",
+        "hdi": 0.71,
+        "ratio": 7.0422535211,
+        "ratio_norm": 0.0152862172
+    },
+    {
+        "year": 2020,
+        "code": "IND",
+        "medal_count": 23,
+        "country": "India",
+        "hdi": 0.652,
+        "ratio": 35.2760736196,
+        "ratio_norm": 0.0876296302
+    },
+    {
+        "year": 2020,
+        "code": "IRI",
+        "medal_count": 6,
+        "country": "Iran",
+        "hdi": 0.775,
+        "ratio": 7.7419354839,
+        "ratio_norm": 0.0170790097
+    },
+    {
+        "year": 2020,
+        "code": "IRL",
+        "medal_count": 7,
+        "country": "Ireland",
+        "hdi": 0.948,
+        "ratio": 7.3839662447,
+        "ratio_norm": 0.0161617864
+    },
+    {
+        "year": 2020,
+        "code": "ISR",
+        "medal_count": 13,
+        "country": "Israel",
+        "hdi": 0.912,
+        "ratio": 14.2543859649,
+        "ratio_norm": 0.0337658375
+    },
+    {
+        "year": 2020,
+        "code": "ITA",
+        "medal_count": 109,
+        "country": "Italy",
+        "hdi": 0.899,
+        "ratio": 121.2458286986,
+        "ratio_norm": 0.3079096163
+    },
+    {
+        "year": 2020,
+        "code": "JAM",
+        "medal_count": 18,
+        "country": "Jamaica",
+        "hdi": 0.711,
+        "ratio": 25.3164556962,
+        "ratio_norm": 0.0621101379
+    },
+    {
+        "year": 2020,
+        "code": "JOR",
+        "medal_count": 2,
+        "country": "Jordan",
+        "hdi": 0.743,
+        "ratio": 2.6917900404,
+        "ratio_norm": 0.0041390406
+    },
+    {
+        "year": 2020,
+        "code": "JPN",
+        "medal_count": 204,
+        "country": "Japan",
+        "hdi": 0.922,
+        "ratio": 221.2581344902,
+        "ratio_norm": 0.5641707783
+    },
+    {
+        "year": 2020,
+        "code": "KAZ",
+        "medal_count": 8,
+        "country": "Kazakhstan",
+        "hdi": 0.826,
+        "ratio": 9.6852300242,
+        "ratio_norm": 0.0220583061
+    },
+    {
+        "year": 2020,
+        "code": "KEN",
+        "medal_count": 10,
+        "country": "Kenya",
+        "hdi": 0.6,
+        "ratio": 16.6666666667,
+        "ratio_norm": 0.0399468154
+    },
+    {
+        "year": 2020,
+        "code": "KGZ",
+        "medal_count": 3,
+        "country": "Kyrgyzstan",
+        "hdi": 0.7,
+        "ratio": 4.2857142857,
+        "ratio_norm": 0.0082231469
+    },
+    {
+        "year": 2020,
+        "code": "KOR",
+        "medal_count": 66,
+        "country": "South Korea",
+        "hdi": 0.928,
+        "ratio": 71.1206896552,
+        "ratio_norm": 0.1794741575
+    },
+    {
+        "year": 2020,
+        "code": "KSA",
+        "medal_count": 1,
+        "country": "Saudi Arabia",
+        "hdi": 0.875,
+        "ratio": 1.1428571429,
+        "ratio_norm": 0.0001702156
+    },
+    {
+        "year": 2020,
+        "code": "KUW",
+        "medal_count": 1,
+        "country": "Kuwait",
+        "hdi": 0.837,
+        "ratio": 1.1947431302,
+        "ratio_norm": 0.0003031629
+    },
+    {
+        "year": 2020,
+        "code": "LAT",
+        "medal_count": 18,
+        "country": "Latvia",
+        "hdi": 0.879,
+        "ratio": 20.4778156997,
+        "ratio_norm": 0.0497121085
+    },
+    {
+        "year": 2020,
+        "code": "LIE",
+        "medal_count": 1,
+        "country": "Liechtenstein",
+        "hdi": 0.929,
+        "ratio": 1.0764262648,
+        "ratio_norm": 0.0
+    },
+    {
+        "year": 2020,
+        "code": "LTU",
+        "medal_count": 2,
+        "country": "Lithuania",
+        "hdi": 0.888,
+        "ratio": 2.2522522523,
+        "ratio_norm": 0.0030128146
+    },
+    {
+        "year": 2020,
+        "code": "LUX",
+        "medal_count": 1,
+        "country": "Luxembourg",
+        "hdi": 0.916,
+        "ratio": 1.0917030568,
+        "ratio_norm": 0.0000391437
+    },
+    {
+        "year": 2020,
+        "code": "MAR",
+        "medal_count": 1,
+        "country": "Morocco",
+        "hdi": 0.683,
+        "ratio": 1.4641288433,
+        "ratio_norm": 0.0009934089
+    },
+    {
+        "year": 2020,
+        "code": "MAS",
+        "medal_count": 3,
+        "country": "Malaysia",
+        "hdi": 0.81,
+        "ratio": 3.7037037037,
+        "ratio_norm": 0.0067318633
+    },
+    {
+        "year": 2020,
+        "code": "MDA",
+        "medal_count": 1,
+        "country": "Moldova",
+        "hdi": 0.77,
+        "ratio": 1.2987012987,
+        "ratio_norm": 0.0005695345
+    },
+    {
+        "year": 2020,
+        "code": "MEX",
+        "medal_count": 25,
+        "country": "Mexico",
+        "hdi": 0.763,
+        "ratio": 32.7653997379,
+        "ratio_norm": 0.0811965398
+    },
+    {
+        "year": 2020,
+        "code": "MGL",
+        "medal_count": 4,
+        "country": "Mongolia",
+        "hdi": 0.741,
+        "ratio": 5.3981106613,
+        "ratio_norm": 0.011073436
+    },
+    {
+        "year": 2020,
+        "code": "MKD",
+        "medal_count": 1,
+        "country": "North Macedonia",
+        "hdi": 0.783,
+        "ratio": 1.2771392082,
+        "ratio_norm": 0.000514286
+    },
+    {
+        "year": 2020,
+        "code": "NAM",
+        "medal_count": 1,
+        "country": "Namibia",
+        "hdi": 0.647,
+        "ratio": 1.5455950541,
+        "ratio_norm": 0.0012021495
+    },
+    {
+        "year": 2020,
+        "code": "NED",
+        "medal_count": 100,
+        "country": "Netherlands",
+        "hdi": 0.945,
+        "ratio": 105.8201058201,
+        "ratio_norm": 0.2683843435
+    },
+    {
+        "year": 2020,
+        "code": "NGR",
+        "medal_count": 2,
+        "country": "Nigeria",
+        "hdi": 0.547,
+        "ratio": 3.6563071298,
+        "ratio_norm": 0.0066104192
+    },
+    {
+        "year": 2020,
+        "code": "NOR",
+        "medal_count": 98,
+        "country": "Norway",
+        "hdi": 0.969,
+        "ratio": 101.1351909185,
+        "ratio_norm": 0.2563802033
+    },
+    {
+        "year": 2020,
+        "code": "NZL",
+        "medal_count": 70,
+        "country": "New Zealand",
+        "hdi": 0.94,
+        "ratio": 74.4680851064,
+        "ratio_norm": 0.1880511766
+    },
+    {
+        "year": 2020,
+        "code": "PHI",
+        "medal_count": 4,
+        "country": "Philippines",
+        "hdi": 0.699,
+        "ratio": 5.7224606581,
+        "ratio_norm": 0.0119045168
+    },
+    {
+        "year": 2020,
+        "code": "POL",
+        "medal_count": 38,
+        "country": "Poland",
+        "hdi": 0.88,
+        "ratio": 43.1818181818,
+        "ratio_norm": 0.1078864903
+    },
+    {
+        "year": 2020,
+        "code": "POR",
+        "medal_count": 3,
+        "country": "Portugal",
+        "hdi": 0.87,
+        "ratio": 3.4482758621,
+        "ratio_norm": 0.0060773815
+    },
+    {
+        "year": 2020,
+        "code": "QAT",
+        "medal_count": 4,
+        "country": "Qatar",
+        "hdi": 0.872,
+        "ratio": 4.5871559633,
+        "ratio_norm": 0.0089955297
+    },
+    {
+        "year": 2020,
+        "code": "ROU",
+        "medal_count": 11,
+        "country": "Romania",
+        "hdi": 0.832,
+        "ratio": 13.2211538462,
+        "ratio_norm": 0.0311183907
+    },
+    {
+        "year": 2020,
+        "code": "RSA",
+        "medal_count": 3,
+        "country": "South Africa",
+        "hdi": 0.724,
+        "ratio": 4.1436464088,
+        "ratio_norm": 0.0078591269
+    },
+    {
+        "year": 2020,
+        "code": "RUS",
+        "medal_count": 294,
+        "country": "Russia",
+        "hdi": 0.818,
+        "ratio": 359.413202934,
+        "ratio_norm": 0.9181650002
+    },
+    {
+        "year": 2020,
+        "code": "SLO",
+        "medal_count": 22,
+        "country": "Slovenia",
+        "hdi": 0.918,
+        "ratio": 23.9651416122,
+        "ratio_norm": 0.0586476708
+    },
+    {
+        "year": 2020,
+        "code": "SMR",
+        "medal_count": 4,
+        "country": "San Marino",
+        "hdi": 0.895,
+        "ratio": 4.469273743,
+        "ratio_norm": 0.0086934806
+    },
+    {
+        "year": 2020,
+        "code": "SRB",
+        "medal_count": 35,
+        "country": "Serbia",
+        "hdi": 0.809,
+        "ratio": 43.2632880099,
+        "ratio_norm": 0.1080952401
+    },
+    {
+        "year": 2020,
+        "code": "SUI",
+        "medal_count": 63,
+        "country": "Switzerland",
+        "hdi": 0.963,
+        "ratio": 65.4205607477,
+        "ratio_norm": 0.1648687383
+    },
+    {
+        "year": 2020,
+        "code": "SVK",
+        "medal_count": 52,
+        "country": "Slovakia",
+        "hdi": 0.867,
+        "ratio": 59.9769319493,
+        "ratio_norm": 0.1509205483
+    },
+    {
+        "year": 2020,
+        "code": "SWE",
+        "medal_count": 87,
+        "country": "Sweden",
+        "hdi": 0.951,
+        "ratio": 91.4826498423,
+        "ratio_norm": 0.231647533
+    },
+    {
+        "year": 2020,
+        "code": "SYR",
+        "medal_count": 1,
+        "country": "Syria",
+        "hdi": 0.57,
+        "ratio": 1.7543859649,
+        "ratio_norm": 0.0017371336
+    },
+    {
+        "year": 2020,
+        "code": "THA",
+        "medal_count": 2,
+        "country": "Thailand",
+        "hdi": 0.798,
+        "ratio": 2.5062656642,
+        "ratio_norm": 0.0036636722
+    },
+    {
+        "year": 2020,
+        "code": "TKM",
+        "medal_count": 1,
+        "country": "Turkmenistan",
+        "hdi": 0.744,
+        "ratio": 1.3440860215,
+        "ratio_norm": 0.0006858236
+    },
+    {
+        "year": 2020,
+        "code": "TUR",
+        "medal_count": 14,
+        "country": "Turkey",
+        "hdi": 0.838,
+        "ratio": 16.7064439141,
+        "ratio_norm": 0.0400487365
+    },
+    {
+        "year": 2020,
+        "code": "UGA",
+        "medal_count": 4,
+        "country": "Uganda",
+        "hdi": 0.571,
+        "ratio": 7.0052539405,
+        "ratio_norm": 0.0151914133
+    },
+    {
+        "year": 2020,
+        "code": "UKR",
+        "medal_count": 32,
+        "country": "Ukraine",
+        "hdi": 0.783,
+        "ratio": 40.8684546616,
+        "ratio_norm": 0.1019589675
+    },
+    {
+        "year": 2020,
+        "code": "USA",
+        "medal_count": 362,
+        "country": "United States",
+        "hdi": 0.925,
+        "ratio": 391.3513513514,
+        "ratio_norm": 1.0
+    },
+    {
+        "year": 2020,
+        "code": "UZB",
+        "medal_count": 4,
+        "country": "Uzbekistan",
+        "hdi": 0.723,
+        "ratio": 5.5325034578,
+        "ratio_norm": 0.0114177901
+    },
+    {
+        "year": 2020,
+        "code": "VEN",
+        "medal_count": 4,
+        "country": "Venezuela",
+        "hdi": 0.699,
+        "ratio": 5.7224606581,
+        "ratio_norm": 0.0119045168
+    }
+]
